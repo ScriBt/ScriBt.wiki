@@ -61,3 +61,17 @@ For eg. https://github.com/CyanogenMod/android_packages_apps_Trebuchet can be re
 This Action cancels the syncing of this Project and Removes the checked out Output on Completion of Sync.
 
 4. Replacing a Repository
+
+Suppose you don't want a particular repository to be Synced from the ROM's manifest, instead you want to sync it from another Location/Organization, then you can do this.
+
+Add a remove-project tag to remove the repository
+Add a project tag to add the repository
+
+This order has to be followed. XMLs are interpreted in an up->down manner
+
+If you don't remove the project, and only add the project which syncs to the same path, then 'repo' would throw this error...
+
+**WiP**
+
+
+Both projects are meant to be the same if their Checkout Path is the SAME.
