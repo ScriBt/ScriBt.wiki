@@ -1,1 +1,63 @@
-Initializing the ROM Repository
+This is the First step to start off with.
+
+This Action Initializes the ROM's manifest, which consists of a list of repos to be Synced.
+
+Options Available :
+
+Referencing : This is a great Bandwidth/Disk Space Saver option provided by 'repo'. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
+
+Custom Manifests :
+
+Custom Manifests act as an Addition to the Repositories mentioned in the ROM's manifest. Users can Add their Device Specific Repositories so that it gets Synced with the ROM's repositories.
+
+Operations that can be performed with a Custom Manifest...
+
+1. Adding a Remote
+
+A Remote is any Repository Hosting Website/System. Some of the popular Hosting Systems are...
+
+* GitHub
+* GitLab
+* BitBucket
+
+GitHub is the most-used Hosting system by ROM Developers, but you can use the other two too.
+
+To add a Remote, you need to enter this code in the Custom Manifest
+
+```<remote  name="github"
+            fetch="https://github.com" />```
+
+It can also be used for Creating Aliases from Several Repos, for example, Adding the CM Repository as a remote
+
+```<remote  name="cm"
+            fetch="https://github.com/CyanogenMod"
+            revision="cm-14.1" />```
+
+where revision is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned
+
+2. Adding a Repository
+
+You can add a Repository in this Format
+
+For eg. https://github.com/CyanogenMod/android_device_google_marlin can be added in this way
+
+`<project name="CyanogenMod/android_device_google_marlin" path="device/google/marlin" remote="github" revision="cm-14.1" />`
+
+Tag's Parameters
+
+name -> Name of the Repository
+path -> Path to which this repository is to be synced
+revision -> Branch of the Repository
+remote -> Remote acts an alias to a GitHub Organization / any Repository Hosting Site
+
+3. Removing a Repository
+
+A Project can be removed by Specifying it's name in this format
+
+For eg. https://github.com/CyanogenMod/android_packages_apps_Trebuchet can be removed in this way
+
+`<remove-project name="CyanogenMod/android_packages_apps_Trebuchet" />`
+
+This Action cancels the syncing of this Project and Removes the checked out Output on Completion of Sync.
+
+4. Replacing a Repository
