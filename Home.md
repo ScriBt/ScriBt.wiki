@@ -1,1 +1,27 @@
-Welcome to ScriBt wiki!
+![ScriBt Banner](https://camo.githubusercontent.com/5cec6457504eb9c4651db6a22c48414a083215e7/687474703a2f2f692e696d6775722e636f6d2f357039376639692e706e673f32)
+
+#About Projekt ScriBt
+
+Projekt ScriBt, is my attempt to Automate Android ROM building from Source, By a Series of Prompts, which does the task as well as make it Understandable so that the user could try it by himself/herself manually. It helps the user in the Entire procedure required to build an Android ROM from Source.
+
+Started on 07th May, 2016 and Publicly Released on 19th November, 2016.
+
+ScriBt is based on various Developer and User Experiences and would be based on the same.
+
+ScriBt is completely an Open-Source Project and is licensed under the GNU General Public License v2, available in the File [ROM.sh](https://github.com/a7r3/ScriBt/blob/master/ROM.sh), the main file of ScriBt,
+
+To start Reading further, following is the List of Content Pages, ordered with respect to the Procedural steps.
+
+[Tools](https://github.com/a7r3/ScriBt/wiki/Tools)
+
+[Init](https://github.com/a7r3/ScriBt/wiki/Initializing-a-ROM's-Manifest)
+
+[Sync](https://github.com/a7r3/ScriBt/wiki/Syncing-the-Sources)
+
+[Pre-Build](https://github.com/a7r3/ScriBt/wiki/Pre-Build)
+
+[Build](https://github.com/a7r3/ScriBt/wiki/Build)
+
+[Miscellaneous](https://github.com/a7r3/ScriBt/wiki/Miscellaneous)
+
+#Happy ScriBting!
