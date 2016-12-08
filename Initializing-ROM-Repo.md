@@ -1,77 +1,89 @@
 This is the First step to start off with.
 
-This Action Initializes the ROM's manifest, which consists of a list of repos to be Synced.
+This Action Initializes the ROM's manifest, which consists of a list of Repositories to be Synced.
 
-Options Available :
+**Referencing another ROM Source while syncing another**. This is a great Bandwidth/Disk Space Saver option provided by `repo`. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
 
-Referencing : This is a great Bandwidth/Disk Space Saver option provided by 'repo'. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
+#Custom Manifests :
 
-Custom Manifests :
+Custom Manifests (popularly called `local manifests`) act as an Addition to the Repositories mentioned in the ROM's manifest. Users can Add their Device Specific Repositories (and some manifest operations) so that it gets Synced with the ROM's repositories. It is written in XML.
 
-Custom Manifests act as an Addition to the Repositories mentioned in the ROM's manifest. Users can Add their Device Specific Repositories so that it gets Synced with the ROM's repositories.
+These manifests should be made under .repo/local_manifests folder. Name of the manifest can be user-desired, default is local_manifest.xml
 
-Operations that can be performed with a Custom Manifest...
+##Operations that can be performed with a Custom Manifest
 
-1. Adding a Remote
+###1. Adding a Remote
 
 A Remote is any Repository Hosting Website/System. Some of the popular Hosting Systems are...
 
 * GitHub
 * GitLab
 * BitBucket
+And many more...
 
-GitHub is the most-used Hosting system by ROM Developers, but you can use the other two too.
+**GitHub** is the most-used Repository hosting service used by ROM Developers, but you can use the other two too.
 
 To add a Remote, you need to enter this code in the Custom Manifest
 
-```<remote  name="github"
-            fetch="https://github.com" />```
+```<remote  name="name_of_your_choice"
+            fetch="https://website_url.com" />```
 
-It can also be used for Creating Aliases from Several Repos, for example, Adding the CM Repository as a remote
+It can also be used for Creating **Aliases** from Several Repos. For example, to add the CM Repository as a remote...
 
 ```<remote  name="cm"
             fetch="https://github.com/CyanogenMod"
             revision="cm-14.1" />```
 
-where revision is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned
+Where **revision** is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned for projects.
 
-2. Adding a Repository
+`<project name="android_apps_packages_Snap" remote="cm" revision="cm-14.1" />`
 
-You can add a Repository in this Format
+Here, the Remote is 'cm' whose Fetch URL is https://github.com/CyanogenMod. repo searches for this name under this Fetch tag.
 
-For eg. https://github.com/CyanogenMod/android_device_google_marlin can be added in this way
+###2. Adding a Repository
+
+You can add a Repository in this Format...
+
+For eg. https://github.com/CyanogenMod/android_device_google_marlin (Google Pixel Device Tree) can be added in this way
 
 `<project name="CyanogenMod/android_device_google_marlin" path="device/google/marlin" remote="github" revision="cm-14.1" />`
 
-Tag's Parameters
+####Tag's Parameters Explained
 
-name -> Name of the Repository
-path -> Path to which this repository is to be synced
-revision -> Branch of the Repository
-remote -> Remote acts an alias to a GitHub Organization / any Repository Hosting Site
+**No parameters should contain spaces in it.**
 
-3. Removing a Repository
+`name` -> Name of the Repository
 
-A Project can be removed by Specifying it's name in this format
+`path` -> Path to which this repository is to be synced
 
-For eg. https://github.com/CyanogenMod/android_packages_apps_Trebuchet can be removed in this way
+`revision` -> Branch of the Repository
+
+`remote` -> Remote acts an alias to a GitHub Organization / any Repository Hosting Service
+
+###3. Removing a Repository
+
+A Project can be removed by Specifying its repository name in this format
+
+Ex. https://github.com/CyanogenMod/android_packages_apps_Trebuchet can be removed in this way
 
 `<remove-project name="CyanogenMod/android_packages_apps_Trebuchet" />`
 
 This Action cancels the syncing of this Project and Removes the checked out Output on Completion of Sync.
 
-4. Replacing a Repository
+###4. Replacing a Repository
 
-Suppose you don't want a particular repository to be Synced from the ROM's manifest, instead you want to sync it from another Location/Organization, then you can do this.
+Suppose you don't want a particular repository to be Synced from the ROM's manifest, instead, you want to sync it from another Location/Organization, then you can do this.
 
-Add a remove-project tag to remove the repository
-Add a project tag to add the repository
+> Add a **remove-project** tag to remove the repository from the Main manifest
+
+> Add a **project** tag to add the repository as a replacement
 
 This order has to be followed. XMLs are interpreted in an up->down manner
 
-If you don't remove the project, and only add the project which syncs to the same path, then 'repo' would throw this error...
+If you don't remove the project (or swap the order stated above), and only add the project which syncs to the same path, then 'repo' would throw this error...
 
-**WiP**
+`fatal: duplicate path **path/to/project** in /a_home/a_user/a_folder/.repo/manifest.xml`
 
+Which means that there are more than one projects which are getting synced to the SAME path, you have to remove either of them.
 
-Both projects are meant to be the same if their Checkout Path is the SAME.
+_Both projects are the same if their Checkout Path is the SAME._
