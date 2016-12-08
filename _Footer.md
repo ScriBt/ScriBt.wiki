@@ -1,1 +1,2 @@
-Projekt ScriBt, Arvindraj Thangaraj, 2016.
+**Projekt ScriBt**
+Copyright 2016, Arvindraj Thangaraj "a7r3"
