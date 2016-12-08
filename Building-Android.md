@@ -7,12 +7,12 @@
     - No compatibility requirements.
     - Some features of it are quicker incremental builds, and showing progress of the build on compilation
 
-* Companions for Ninja (iirc), which were introduced in Nougat are...
-    - **Kati** - https://android.googlesource.com/platform/build/kati/#kati
-    (AFAIK, It Generates a .ninja file, in BluePrint Language, which guides through the build process...)
-    - **Soong** - https://android.googlesource.com/platform/build/soong#Soong
-    - **BluePrint** - https://android.googlesource.com/platform/build/blueprint/#Blueprint-Build-System
-    (A Language...)
+* Companions for Ninja, which were also introduced in Nougat are...
+    - [Kati](https://android.googlesource.com/platform/build/kati/#kati)
+      This is a tool which helps in generation of a .ninja file, in BluePrint Language, which guides through the build process...
+    - [Soong](https://android.googlesource.com/platform/build/soong#Soong)
+    - [BluePrint](https://android.googlesource.com/platform/build/blueprint/#Blueprint-Build-System)
+    A Language, possible successor of the Makefile Language
 
 So, the ways of building Android are...
 
