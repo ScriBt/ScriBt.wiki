@@ -1,5 +1,3 @@
-#Supported ROMs
-
 1. AICP
 2. AOKP
 3. AOSiP
