@@ -82,7 +82,7 @@ This order has to be followed. XMLs are interpreted in an up->down manner
 
 If you don't remove the project (or swap the order stated above), and only add the project which syncs to the same path, then 'repo' would throw this error...
 
-`fatal: duplicate path **path/to/project** in /a_home/a_user/a_folder/.repo/manifest.xml`
+`fatal: duplicate path path/to/project in /a_home/a_user/a_folder/.repo/manifest.xml`
 
 Which means that there are more than one projects which are getting synced to the SAME path, you have to remove either of them.
 
