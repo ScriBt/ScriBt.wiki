@@ -8,7 +8,7 @@ Projekt ScriBt, is my attempt to Automate Android ROM building from Source, By a
 
 ScriBt is based on various Developer and User Experiences and would be based on the same.
 
-ScriBt is completely an Open-Source Project and is licensed under the GNU General Public License v2, available in the File [ROM.sh](https://github.com/a7r3/ScriBt/blob/master/ROM.sh), the main file of ScriBt,
+_**ScriBt is completely an Open-Source Project** and is licensed under the GNU General Public License v2, available in the File [ROM.sh](https://github.com/a7r3/ScriBt/blob/master/ROM.sh), the main file of ScriBt._
 
 To start Reading further, following is the List of Content Pages, ordered with respect to the Procedural steps.
 
