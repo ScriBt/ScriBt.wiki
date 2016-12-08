@@ -27,9 +27,13 @@ If Enabled, Local Sources having changes would be overwritten by Remote, thus en
 If User doesn't specify one of these Prompts by ScriBt, the Default Responses are
 
 No. Of Jobs           -> **1**
+
 Silent Sync           -> **Disabled**
+
 Sync Current Branch   -> **Enabled**
+
 Force Sync            -> **Disabled**
+
 Clone Depth           -> **not used**
 
 **Sync can be resumed from one point.**
