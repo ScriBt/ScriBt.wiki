@@ -83,4 +83,4 @@ If there are modifications present in the old version, then ScriBt moves it to a
 ```upScriBt``` does the Updating work.
 
 **ROM.sh** first checks for a newer version of upScriBt.sh and **downloads it** if available.
-**upScriBt.sh then **checks updates** for the other files on the basis of the above Procedure
+**upScriBt.sh then checks updates** for the other files on the basis of the above Procedure
