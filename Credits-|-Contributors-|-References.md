@@ -1,0 +1,32 @@
+##Credits
+
+Projekt ScriBt has come all the way along till here, and many people deserve credits for it...
+
+I'd like to say thanks to...
+
+All the ROM Developers for their Dedication towards Android ROM Development, and Linux Shell Programming
+
+[@jackeagle](http://forum.xda-developers.com/member.php?u=5216756)   -     For his [Awesome Guide](http://forum.xda-developers.com/chef-central/android/guide-android-rom-development-t2814763) to build a ROM, an Inspiration!
+[@Adrian DC](http://forum.xda-developers.com/member.php?u=2233641)   -     For his Contributions and Support throughout the Entire Development of ScriBt
+[@nosedive](http://forum.xda-developers.com/member.php?u=1090313)    -     For adding ArchLinux support to ScriBt
+[@akhilnarang](http://forum.xda-developers.com/member.php?u=5854483) -     For providing Initial support and providing usefulness to ScriBt
+[@CubeDev](http://forum.xda-developers.com/member.php?u=7693041)     -     For his contribution of showing build completion time  
+
+_Da Grammar Nazis!_
+
+[@shavendum](http://forum.xda-developers.com/member.php?u=5738548)
+[@Araib93](http://forum.xda-developers.com/member.php?u=5052623)
+
+##Bash Resources
+
+[StackOverflow](stackoverflow.com) - For being my Teacher
+
+bash.cyberbiti.biz
+www.linuxfromscratch.org
+www.tldp.org
+[wiki.bash-hackers.org](http://wiki.bash-hackers.org/syntax/quoting) and [www.gnu.org](https://www.gnu.org/software/bash/manual/html_node/ANSI_002dC-Quoting.html#ANSI_002dC-Quoting) for ANSI C Quoting
+[Ryan's Tutorials](http://ryanstutorials.net/bash-scripting-tutorial) - Simple and Useful Bash Resource
+[Understanding the Working of bash in an OS](https://wiki.archlinux.org/index.php/Bash)
+linuxcommand.org
+mywiki.wooledge.org
+Advancing in the Bash Shell - by samrowe.com
