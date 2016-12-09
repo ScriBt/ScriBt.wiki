@@ -18,12 +18,12 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 
 [StackOverflow](stackoverflow.com) - For being my Teacher
 
-bash.cyberbiti.biz
-www.linuxfromscratch.org
-www.tldp.org
-[wiki.bash-hackers.org](http://wiki.bash-hackers.org/syntax/quoting) and [www.gnu.org](https://www.gnu.org/software/bash/manual/html_node/ANSI_002dC-Quoting.html#ANSI_002dC-Quoting) for ANSI C Quoting
-[Ryan's Tutorials](http://ryanstutorials.net/bash-scripting-tutorial) - Simple and Useful Bash Resource
-[Understanding the Working of bash in an OS](https://wiki.archlinux.org/index.php/Bash)
-linuxcommand.org
-mywiki.wooledge.org
-Advancing in the Bash Shell - by samrowe.com
+bash.cyberbiti.biz  
+www.linuxfromscratch.org  
+www.tldp.org  
+[wiki.bash-hackers.org](http://wiki.bash-hackers.org/syntax/quoting) and [www.gnu.org](https://www.gnu.org/software/bash/manual/html_node/ANSI_002dC-Quoting.html#ANSI_002dC-Quoting) for ANSI C Quoting  
+[Ryan's Tutorials](http://ryanstutorials.net/bash-scripting-tutorial) - Simple and Useful Bash Resource  
+[Understanding the Working of bash in an OS](https://wiki.archlinux.org/index.php/Bash)  
+linuxcommand.org  
+mywiki.wooledge.org  
+Advancing in the Bash Shell - by samrowe.com  
