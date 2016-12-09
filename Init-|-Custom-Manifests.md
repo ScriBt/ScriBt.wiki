@@ -12,20 +12,20 @@ These manifests should be made under .repo/local_manifests folder. Name of the m
 
 ##Basic Syntax of a XML file
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-`<manifest>`
-`...`
-`Statements`
-`...`
+`<?xml version="1.0" encoding="UTF-8"?>`  
+`<manifest>`  
+`...`  
+`Statements`  
+`...`  
 `</manifest>`  
 
 **Explanations**
 
-L1 -> Specification of a typical XML file, with `XML version` as `1.0` with Character Encoding as `UTF-8`
-L2 -> `manifest` start tag
-..
-Statements
-..
+L1 -> Specification of a typical XML file, with `XML version` as `1.0` with Character Encoding as `UTF-8`  
+L2 -> `manifest` start tag  
+..  
+Statements  
+..  
 L3 -> `manifest` end tag  
 
 ##Operations that can be performed with a Custom Manifest
