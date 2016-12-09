@@ -12,10 +12,7 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 [@akhilnarang](http://forum.xda-developers.com/member.php?u=5854483) -     For providing Initial support and providing usefulness to ScriBt  
 [@CubeDev](http://forum.xda-developers.com/member.php?u=7693041)     -     For his contribution of showing build completion time  
 
-##_Da Grammar Nazis!_
-
-[@shavendum](http://forum.xda-developers.com/member.php?u=5738548)
-[@Araib93](http://forum.xda-developers.com/member.php?u=5052623)
+[@shavendum](http://forum.xda-developers.com/member.php?u=5738548) [@Araib93](http://forum.xda-developers.com/member.php?u=5052623) - For helping with all these writings
 
 ##Bash Resources
 
