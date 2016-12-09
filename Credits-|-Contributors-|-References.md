@@ -8,7 +8,7 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 
 [@jackeagle](http://forum.xda-developers.com/member.php?u=5216756)   -     For his [Awesome Guide](http://forum.xda-developers.com/chef-central/android/guide-android-rom-development-t2814763) to build a ROM, an Inspiration!  
 [@Adrian DC](http://forum.xda-developers.com/member.php?u=2233641)   -     For his Contributions and Support throughout the Entire Development of ScriBt  
-[@nosedive](http://forum.xda-developers.com/member.php?u=1090313)    -     For adding ArchLinux support to ScriBt
+[@nosedive](http://forum.xda-developers.com/member.php?u=1090313)    -     For adding ArchLinux support to ScriBt  
 [@akhilnarang](http://forum.xda-developers.com/member.php?u=5854483) -     For providing Initial support and providing usefulness to ScriBt  
 [@CubeDev](http://forum.xda-developers.com/member.php?u=7693041)     -     For his contribution of showing build completion time  
 
