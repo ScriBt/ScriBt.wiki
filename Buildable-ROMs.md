@@ -1,3 +1,5 @@
+### ScriBt supports a particular ROM by the usability of Pre-Build. So far, these are the ROMs that ScriBt can support, Post KitKat. Nothing else special for Supporting a ROM.
+
 1. AICP
 2. AOKP
 3. AOSiP
