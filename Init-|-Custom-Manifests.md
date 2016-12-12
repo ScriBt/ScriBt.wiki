@@ -10,7 +10,7 @@ Custom Manifests (popularly called `local manifests`) act as an Addition to the 
 
 These manifests should be made under .repo/local_manifests folder. Name of the manifest can be user-desired, default is local_manifest.xml
 
-##Basic Syntax of a XML file
+##Basic Syntax of a Manifest (XML)
 
 `<?xml version="1.0" encoding="UTF-8"?>`  
 `<manifest>`  
