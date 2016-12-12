@@ -14,7 +14,7 @@ To start Reading further, following is the List of Content Pages, ordered with r
 
 [Tools](https://github.com/a7r3/ScriBt/wiki/Tools)
 
-[Init](https://github.com/a7r3/ScriBt/wiki/Initializing-a-ROM's-Manifest)
+[Init | Custom Manifests](https://github.com/a7r3/ScriBt/wiki/Init-%7C-Custom-Manifests)
 
 [Sync](https://github.com/a7r3/ScriBt/wiki/Syncing-the-Sources)
 
@@ -22,6 +22,14 @@ To start Reading further, following is the List of Content Pages, ordered with r
 
 [Build](https://github.com/a7r3/ScriBt/wiki/Build)
 
-[Miscellaneous](https://github.com/a7r3/ScriBt/wiki/Miscellaneous)
+[Credits | References](https://github.com/a7r3/ScriBt/wiki/Credits-%7C-References)
+
+Some more Explanatory Pages...
+
+[Buildable ROMs](https://github.com/a7r3/ScriBt/wiki/Building-ROMs)
+
+[Building Android](https://github.com/a7r3/ScriBt/wiki/Building-Android)
+
+[Features of ScriBt](https://github.com/a7r3/ScriBt/wiki/Features)
 
 #Happy ScriBting!
