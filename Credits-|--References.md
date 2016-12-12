@@ -14,16 +14,18 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 
 [@shavendum](http://forum.xda-developers.com/member.php?u=5738548) [@Araib93](http://forum.xda-developers.com/member.php?u=5052623) - For helping with all these writings
 
+[XDA-Developers' Forums](https://forum.xda-developers.com) - For making it Popular to the Public!
+
 ##Bash Resources
 
-[StackOverflow](stackoverflow.com) - For being my Teacher
+[StackOverflow](https://stackoverflow.com) - For being my Teacher
 
-bash.cyberbiti.biz  
-www.linuxfromscratch.org  
-www.tldp.org  
+[bash.cyberbiti.biz](https://bash.cyberbiti.biz)  
+[Linux from Scratch](www.linuxfromscratch.org)  
+[The Linux Documentation Project](www.tldp.org)  
 [wiki.bash-hackers.org](http://wiki.bash-hackers.org/syntax/quoting) and [www.gnu.org](https://www.gnu.org/software/bash/manual/html_node/ANSI_002dC-Quoting.html#ANSI_002dC-Quoting) for ANSI C Quoting  
 [Ryan's Tutorials](http://ryanstutorials.net/bash-scripting-tutorial) - Simple and Useful Bash Resource  
 [Understanding the Working of bash in an OS](https://wiki.archlinux.org/index.php/Bash)  
-linuxcommand.org  
-mywiki.wooledge.org  
-Advancing in the Bash Shell - by samrowe.com  
+[LinuxCommand.org](linuxcommand.org)  
+[Greg's Wiki](http://mywiki.wooledge.org)  
+[Advancing in the Bash Shell](http://samrowe.com/wordpress/advancing-in-the-bash-shell) - by samrowe.com  
