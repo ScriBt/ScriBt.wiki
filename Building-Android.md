@@ -22,3 +22,34 @@ So, the ways of building Android are...
 * Using **Ninja** Build System
     - **with** Jack Toolchain (Nougat onwards)
     - **without** Jack Toolchain (Nougat onwards) - _Reported Non-Working by Users_
+
+## Setting up Android BuildSystem Environment
+
+There are 3 ways (commands) of Setting up the Build Environment
+
+`lunch` - Sets the Device Target which is specified by the user
+`breakfast` - Syncs the Device Dependencies + `lunch`
+`brunch` - `breakfast` + Starts the Build
+
+`brunch` starts the build immediately after Setting the Environment
+
+Usage of each of them
+
+`lunch rom_device-buildtype`
+
+`breakfast device buildtype`
+
+`brunch device`
+
+`rom` - ROM's codename in source
+`device` - Device's Codename
+`buildtype` - Either of these values -> `user`, `eng`, `userdebug`
+
+Explanation of Values of `buildtype` is done [HERE](http://source.android.com/source/building.html#choose-a-target)
+
+Build Type | Use
+----------:|:----
+user       | limited access; suited for production
+userdebug  | like "user" but with root access and debuggability; preferred for debugging
+eng        | development configuration with additional debugging tools  
+
