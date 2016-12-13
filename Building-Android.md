@@ -54,3 +54,5 @@ user       | limited access; suited for production
 userdebug  | like "user" but with root access and debuggability; preferred for debugging
 eng        | development configuration with additional debugging tools  
 
+Where `userdebug` is the preferably used for a Public Custom ROM Release. Debugging Tools in this Build are enough for normal debugging.
+`eng` is only used for debugging non-working things, and not to be publicly released.
