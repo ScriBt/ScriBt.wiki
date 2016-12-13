@@ -31,6 +31,7 @@ There are 3 ways (commands) of Setting up the Build Environment
 `breakfast` - Syncs the Device Dependencies + `lunch`  
 `brunch` - `breakfast` + Starts the Build  
 
+Device Dependencies are synced by looking for a file named [rom_name].dependencies which specifies the same. It's written in JSON.  
 `brunch` starts the build immediately after Setting the Environment  
 
 Usage of each of them  
