@@ -25,27 +25,27 @@ So, the ways of building Android are...
 
 ## Setting up Android BuildSystem Environment
 
-There are 3 ways (commands) of Setting up the Build Environment
+There are 3 ways (commands) of Setting up the Build Environment  
 
-`lunch` - Sets the Device Target which is specified by the user
-`breakfast` - Syncs the Device Dependencies + `lunch`
-`brunch` - `breakfast` + Starts the Build
+`lunch` - Sets the Device Target which is specified by the user  
+`breakfast` - Syncs the Device Dependencies + `lunch`  
+`brunch` - `breakfast` + Starts the Build  
 
-`brunch` starts the build immediately after Setting the Environment
+`brunch` starts the build immediately after Setting the Environment  
 
-Usage of each of them
+Usage of each of them  
 
-`lunch rom_device-buildtype`
+`lunch rom_device-buildtype`  
 
-`breakfast device buildtype`
+`breakfast device buildtype`  
 
-`brunch device`
+`brunch device`  
 
-`rom` - ROM's codename in source
-`device` - Device's Codename
-`buildtype` - Either of these values -> `user`, `eng`, `userdebug`
+`rom` - ROM's codename in source  
+`device` - Device's Codename  
+`buildtype` - Either of these values -> `user`, `eng`, `userdebug`  
 
-Explanation of Values of `buildtype` is done [HERE](http://source.android.com/source/building.html#choose-a-target)
+Explanation of Values of `buildtype` is done [HERE](http://source.android.com/source/building.html#choose-a-target)  
 
 Build Type | Use
 ----------:|:----
