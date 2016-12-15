@@ -34,13 +34,29 @@ Users can add their own commands in the default sequence ( I do it )
 
 For Automating ScriBt
 
-1. PREF.rc must have your Desired Values for all Variables listed
+1. Create a config file of any name, in .rc format (eg. aosp_huashan.rc)
+
+Enter this code in that file
+
+`AUTOMATOR="true_dat";`
+
+This makes itself detectable by ScriBt
+Now, fill the Information with reference to this File
+https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09
+
+Everything you think would be used by ScriBt should be filled.
+
+**There's an example file to make things simple**
+
+https://gist.github.com/a7r3/3a25437701b844e302b36333c054feb3  
 
 2. Enter this on Terminal to Start with Automation
 
 ```
 bash ROM.sh automate
 ```
+
+ScriBt would display the available automation config files, select the one you want to execute, It'd do it for you  
 
 #####Functions that can be automated
 
@@ -84,3 +100,28 @@ If there are modifications present in the old version, then ScriBt moves it to a
 
 **ROM.sh** first checks for a newer version of upScriBt.sh and **downloads it** if available.
 **upScriBt.sh then checks updates** for the other files on the basis of the above Procedure
+
+# Automated Cherry-Picking
+
+The title says everything. In Automated Mode, this function picks the commits which are mentioned in the Config.
+Information needed by this function are...
+
+`URL` -> Link of the GitHub repo in which you want to pick a commit.
+
+URL should be in the format `https://github.com/[user_org]/[repo_name]/tree/[branch_name]`  
+To get this format, open the repository, and choose the branch you want, It'd reload with the specified format, use it.
+
+**Example** : https://github.com/a7r3/ScriBt/tree/master
+
+`DIR` -> Directory under which the commit has to be picked
+
+`CID` -> The SHA ID of the commit. It should be either Forty or Seven Character String
+
+In a config file, to cherrypick a commit, enter these lines
+
+```
+DIR="foo";
+URL="bar";
+CID="lol";
+cherrypick "$DIR" "$URL" "$CID"
+```
