@@ -40,8 +40,9 @@ Enter this code in that file
 
 `AUTOMATOR="true_dat";`
 
-This makes itself detectable by ScriBt
-Now, fill the Information with reference to this File
+This makes itself detectable by ScriBt  
+Now, fill the Information with reference to this File  
+
 https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09
 
 Everything you think would be used by ScriBt should be filled.
