@@ -43,13 +43,13 @@ Enter this code in that file
 This makes itself detectable by ScriBt  
 Now, fill the Information with reference to this File  
 
-https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09
+[vars.ScriBt](https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09)  
 
 Everything you think would be used by ScriBt should be filled.
 
 **There's an example file to make things simple**
 
-https://gist.github.com/a7r3/3a25437701b844e302b36333c054feb3  
+[cm_huashan.rc](https://gist.github.com/a7r3/3a25437701b844e302b36333c054feb3)  
 
 2. Enter this on Terminal to Start with Automation
 
@@ -57,7 +57,9 @@ https://gist.github.com/a7r3/3a25437701b844e302b36333c054feb3
 bash ROM.sh automate
 ```
 
-ScriBt would display the available automation config files, select the one you want to execute, It'd do it for you  
+ScriBt would display the available automation config files, select the one you want to execute, It'd do it for you. It's pretty much similar to a lunch menu on Android
+
+![Automation menu](https://cloud.githubusercontent.com/assets/14874906/21285113/9e940f2a-c455-11e6-99ab-f33bfd3094d3.png)  
 
 #####Functions that can be automated
 
@@ -67,12 +69,6 @@ ScriBt would display the available automation config files, select the one you w
 * the_cherries
 
 **^** - The Device Tree must be Compatible with the ROM you're building (Extra Toolchain Configs, Overlays etc. **ROMNIS-fying is taken care of in Point 3b** ) Else, Issues :) :P
-
-#Variables necessary for Automation
-
-Since Vars have been removed from PREF.rc, those info will be seperately provided by me in the snippet below...
-
-https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09
 
 #Transferability
 
