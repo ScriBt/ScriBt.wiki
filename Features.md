@@ -70,33 +70,42 @@ ScriBt would display the available automation config files, select the one you w
 
 **^** - The Device Tree must be Compatible with the ROM you're building (Extra Toolchain Configs, Overlays etc. **ROMNIS-fying is taken care of in Point 3b** ) Else, Issues :) :P
 
-#Transferability
+#ScriBtofy
 
-```bash ROM.sh cd <directory>```
+This feature (available under 'tools') allows ScriBt to be executed under any directory by adding it's working directory under PATH  
 
-1st Parameter - Indicates that you want to transfer it - alias is 'cd' to make it similiar with the 'cd' command
+What it does ?  
+1. Creates a file '.scribt' under ${HOME} directory  
+2. Adds this code: ```export PATH=/wherever/is/ScriBt:$PATH```  
+3. Adds code to execute '.scribt' under .bashrc:  
+```# ScriBtofy```
+```source .scribt;```
+Done!  
 
-2nd Parameter - The directory to which you need to transfer ScriBt
+You can do this procedure as many times as you want, just in case if you've Shifted ScriBt somewhere else.  
 
-Make sure you enter a proper directory, which has **read/write permissions**. This action will **transfer** ScriBt to the directory mentioned by the user as well as **execute** it from that directory.
+ScriBt can be executed normally (after ScriBtofication) ```bash ROM.sh```
 
-If you want to automate the ScriBt after changing directory, then 3rd Parameter should be 'automate'. It'd look like this...
+However, if you want to test another version of ScriBt (which is not in PATH) , then execute this command under that particular directory  
 
-```bash ROM.sh cd <directory> automate```
+```bash ./ROM.sh```
+
+This command executes ROM.sh which is present at the current directory instead of the one in PATH.  
+This command also applies if you want to sync the source to the same location where ScriBt has been cloned.   
+ScriBt gives preference to local ROM.rc to be executed (instead of the ROM.rc in PATH), if it is PRESENT.
 
 # Updates
 
-ScriBt is updated on the basis of the Version Number mentioned in a file named VERSION
-
-**Do not try to EDIT it**
-
-If the Version Number in GitHub is more than the Local Version number, then ScriBt will prompt the user to update.
-If there are modifications present in the old version, then ScriBt moves it to a folder named 'old'. You will find your old Scripts there.
+ScriBt is updated on the basis of the HEAD's SHA ID
+HEAD is the latest commit (SHA ID) of any Repository's commit list
+If the HEAD of Local Clone and HEAD of Remote Clone is different, then ScriBt notifies the user to update itself.
 
 ```upScriBt``` does the Updating work.
 
-**ROM.sh** first checks for a newer version of upScriBt.sh and **downloads it** if available.
-**upScriBt.sh then checks updates** for the other files on the basis of the above Procedure
+**ROM.sh** force-downloads upScriBt.sh from 'master' branch.
+**upScriBt.sh then checks updates** on the basis of the above Procedure
+
+upScriBt works for both 'master' and 'staging' branches. If Branch name is different, then It won't update.
 
 # Automated Cherry-Picking
 
