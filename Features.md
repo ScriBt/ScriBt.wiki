@@ -78,7 +78,7 @@ What it does ?
 1. Creates a file '.scribt' under ${HOME} directory  
 2. Adds this code: ```export PATH=/wherever/is/ScriBt:$PATH```  
 3. Adds code to execute '.scribt' under .bashrc:  
-```# ScriBtofy```
+```# ScriBtofy```  
 ```source .scribt;```
 Done!  
 
