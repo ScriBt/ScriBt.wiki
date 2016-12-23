@@ -96,11 +96,11 @@ ScriBt gives preference to local ROM.rc to be executed (instead of the ROM.rc in
 
 # Updates
 
-ScriBt is updated on the basis of the HEAD's SHA ID
-HEAD is the latest commit (SHA ID) of any Repository's commit list
-If the HEAD of Local Clone and HEAD of Remote Clone is different, then ScriBt notifies the user to update itself.
+ScriBt is updated on the basis of the HEAD's SHA ID  
+HEAD is the latest commit (SHA ID) of any Repository's commit list  
+If the HEAD of Local Clone and HEAD of Remote Clone is different, then ScriBt notifies the user to update itself.  
 
-```upScriBt``` does the Updating work.
+```upScriBt``` does the Updating work.  
 
 **ROM.sh** force-downloads upScriBt.sh from 'master' branch.
 **upScriBt.sh then checks updates** on the basis of the above Procedure
