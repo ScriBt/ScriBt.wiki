@@ -79,7 +79,7 @@ What it does ?
 2. Adds this code: ```export PATH=/wherever/is/ScriBt:$PATH```  
 3. Adds code to execute '.scribt' under .bashrc:  
 ```# ScriBtofy```  
-```source .scribt;```  
+```. ~/.scribt;```  
 Done!  
 
 You can do this procedure as many times as you want, just in case if you've Shifted ScriBt somewhere else.  
