@@ -7,6 +7,20 @@ where <name> would be the directory under which ScriBt would be cloned
 
 ##Usage
 
+###Normal Usage
+
+**If you want to run ScriBt which is under a Directory (Normal Usage if you haven't added ScriBt to PATH)**
+
+```bash ./ROM.sh```
+
+Interactive Mode
+
+```bash ./ROM.sh automate```
+
+Automatic Mode
+
+###Running ScriBt from PATH
+
 **For running ScriBt which is in _PATH_**
 
 ```bash ROM.sh```
@@ -14,16 +28,6 @@ where <name> would be the directory under which ScriBt would be cloned
 Interactive Mode
 
 ```bash ROM.sh automate```
-
-Automatic Mode
-
-**If you don't want to run ScriBt which is in _PATH_, instead you want to execute another version of it, then**
-
-```bash ./ROM.sh```
-
-Interactive Mode
-
-```bash ./ROM.sh automate```
 
 Automatic Mode
 
