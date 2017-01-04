@@ -7,28 +7,10 @@ where <name> would be the directory under which ScriBt would be cloned
 
 ##Usage
 
-###Normal Usage
+![Usage](https://cloud.githubusercontent.com/assets/14874906/21643520/c24973bc-d2ae-11e6-879e-e3b0c467b44c.png)
 
-**If you want to run ScriBt which is under a Directory (Normal Usage if you haven't added ScriBt to PATH)**
+**Version**
 
-```bash ./ROM.sh```
+![Version](https://cloud.githubusercontent.com/assets/14874906/21643546/df1b646e-d2ae-11e6-9157-58eebeaf34dd.png)
 
-Interactive Mode
-
-```bash ./ROM.sh automate```
-
-Automatic Mode
-
-###Running ScriBt from PATH
-
-**For running ScriBt which is in _PATH_**
-
-```bash ROM.sh```
-
-Interactive Mode
-
-```bash ROM.sh automate```
-
-Automatic Mode
-
-**Here, ROM.sh is the file which is already present under a directory AND which is not under PATH**
+Identical to Projekt's title on XDA Forum thread
