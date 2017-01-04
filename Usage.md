@@ -7,7 +7,7 @@ where <name> would be the directory under which ScriBt would be cloned
 
 ##Usage
 
-![Usage](https://cloud.githubusercontent.com/assets/14874906/21643520/c24973bc-d2ae-11e6-879e-e3b0c467b44c.png)
+![Usage](https://cloud.githubusercontent.com/assets/14874906/21643677/a6cbf118-d2af-11e6-9184-de2d59d3d8e4.png)
 
 **Version**
 
