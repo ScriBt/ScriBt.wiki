@@ -30,16 +30,16 @@ User is prompted to enter the path to the Kernel Toolchain. After entering the p
 
 Collection of these prompts are required to setup the CROSS_COMPILE variable which points to the path of Kernel Toolchain  
 
-```CROSS_COMPILE=[toolchain-path]/bin/[prefix]-```  
+`CROSS_COMPILE=[toolchain-path]/bin/[prefix]-`  
 
 ##3. Cleaning the Kernel source  
 
 There are two ways (based on their extent) of cleaning a Kernel source  
 
-a. ```clean```  
+a. `clean`  
 
-This option cleans the intermediate ```object files (.o)``` , ```kernel modules (.ko)```, and other intermediates  
+This option cleans the intermediate `object files (.o)` , `kernel modules (.ko)`, and other intermediates  
 
-b. ```mrproper```  
+b. `mrproper`  
 
-This option, in addition with performing ```clean``` also cleans the Kernel configuration file (```.config```), which is equivalent to a complete cleanup. Do note that the defconfig has to be set again since ```.config``` is deleted  
+This option, in addition with performing `clean` also cleans the Kernel configuration file (`.config`), which is equivalent to a complete cleanup. Do note that the defconfig has to be set again since `.config` is deleted  
