@@ -1,10 +1,10 @@
 Documentation - WiP
 
-Steps involved in building a Kernel include
+##Steps involved in building a Kernel include
 
-Pointing ScriBt to the Kernel Source
+##v#Pointing ScriBt to the Kernel Source
 
-1. Setting up the Defconfig
+###1. Setting up the Defconfig
 
 Kernel Definition Config (defconfig) is a complete set of Kernel parameters which allow the Kernel's buildsystem to build the kernel with the specified parameters.  
 
@@ -24,7 +24,7 @@ Ex.
 1 would select the defconfig with the CPU Architecture as ARM  
 2 would select the defconfig with the CPU architecture as ARM64  
 
-2. Setting up the Toolchain
+##2. Setting up the Toolchain
 
 User is prompted to enter the path to the Kernel Toolchain. After entering the path, a check for finding the Toolchain binaries is performed, and the Toolchain prefix is shown after the check is successful.  
 
@@ -32,7 +32,7 @@ Collection of these prompts are required to setup the CROSS_COMPILE variable whi
 
 ```CROSS_COMPILE=[toolchain-path]/bin/[prefix]-```  
 
-3. Cleaning the Kernel source  
+##3. Cleaning the Kernel source  
 
 There are two ways (based on their extent) of cleaning a Kernel source  
 
