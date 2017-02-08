@@ -34,7 +34,7 @@ Collection of these prompts are required to setup the CROSS_COMPILE variable whi
 
 ##3. Cleaning the Kernel source  
 
-There are two ways (based on their extent) of cleaning a Kernel source  
+There are two ways (based on their extent) of cleaning a Linux (or Android) Kernel source  
 
 a. `clean`  
 
