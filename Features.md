@@ -131,3 +131,16 @@ URL="bar";
 CID="lol";
 cherrypick "$DIR" "$URL" "$CID"
 ```
+
+#ScriBtStatus
+
+**ScriBt provides a brief status of itself, which is specific to the version the user is running**
+
+Message comes up on the start of execution, and can be changed by myself. This would be an instant way of communicating to the user about the version he/she is currently running.  
+
+Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) branch  
+
+```[!] Important Message```  
+
+```On 'master' branch:```  
+```Things are alright, bugs from v1.61 have been smashed!```  
