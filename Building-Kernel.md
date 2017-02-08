@@ -10,7 +10,7 @@ Kernel Definition Config (defconfig) is a complete set of Kernel parameters whic
 
 ScriBt then searches for the Defconfig under the kernel source by prompting for the Device's codename. A defconfig has the following naming convention  
 
-**[#]_[CODENAME]_[#]_defconfig**
+`[#]_[CODENAME]_[#]_defconfig`
 
 Anything can be there in place of '[#]', but presence of Device's Codename [CODENAME] is mandatory.  
 Ex. ```viskan_huashan_defconfig``` ```huashan_defconfig``` ```huashan_akernel_defconfig```  
