@@ -43,3 +43,7 @@ This option cleans the intermediate `object files (.o)` , `kernel modules (.ko)`
 b. `mrproper`  
 
 This option, in addition with performing `clean` also cleans the Kernel configuration file (`.config`), which is equivalent to a complete cleanup. Do note that the defconfig has to be set again since `.config` is deleted  
+
+##4. Building the Kernel
+
+Starts building the Kernel with the provided parameters.
