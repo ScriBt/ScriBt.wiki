@@ -4,8 +4,8 @@
 
 ###0. Pointing ScriBt to the Kernel Source
 
-**Enter the location of the Kernel Source from '/' (Root)**  
-
+**Enter the location of the Kernel Source from '/' (Root)** 
+ 
 ###1. Setting up the Defconfig
 
 Kernel Definition Config (defconfig) is a complete set of Kernel parameters which allow the Kernel's buildsystem to build the kernel with the specified parameters.  
@@ -26,6 +26,8 @@ Ex.
 1 would select the defconfig with the CPU Architecture as ARM  
 2 would select the defconfig with the CPU architecture as ARM64  
 
+![Where am I ?](https://cloud.githubusercontent.com/assets/14874906/22977730/df14ce38-f3b5-11e6-889b-32094f997081.png)  
+
 ##2. Setting up the Toolchain
 
 User is prompted to enter the path to the Kernel Toolchain. **User has to mention the location from '/'**. After entering the path, a check for finding the Toolchain binaries is performed, and the Toolchain prefix is shown after the check is successful.  
@@ -33,6 +35,8 @@ User is prompted to enter the path to the Kernel Toolchain. **User has to mentio
 Collection of these prompts are required to setup the CROSS_COMPILE variable which points to the path of Kernel Toolchain  
 
 `CROSS_COMPILE=[toolchain-path]/bin/[prefix]-`  
+
+![TC](https://cloud.githubusercontent.com/assets/14874906/22977778/17ab6df6-f3b6-11e6-9597-1ad1ac5ad67e.png)  
 
 ##3. Cleaning the Kernel source  
 
@@ -45,6 +49,8 @@ This option cleans the intermediate `object files (.o)` , `kernel modules (.ko)`
 b. `mrproper`  
 
 This option, in addition with performing `clean` also cleans the Kernel configuration file (`.config`), which is equivalent to a complete cleanup. Do note that the defconfig has to be set again since `.config` is deleted  
+
+![Clean it](https://cloud.githubusercontent.com/assets/14874906/22977803/30ce50dc-f3b6-11e6-9460-015cd1091f31.png)  
 
 ##4. Building the Kernel
 
