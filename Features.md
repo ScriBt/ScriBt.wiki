@@ -1,30 +1,6 @@
 #What do the colors mean ?
 
-![Colors](https://cloud.githubusercontent.com/assets/14874906/22965623/7cc0b6d8-f384-11e6-8c14-b44e8a632a81.png)
-
-[!] in..
-
-    RED - The Particular Task has Failed / User has Entered an Incorrect Value
-
-    BLUE - Information
-
-    GREEN - Task Completed
-
-    YELLOW - Task to be under Execution
-
-    PINK - AutoBot speaks
-
-[?] in..
-
-    RED - A Question is asked
-
-[>] in..
-
-    CYAN - An Answer is Expected :P
-
-[#] in..
-
-    PINK - Root Access Prompt
+![Colors](https://cloud.githubusercontent.com/assets/14874906/22965623/7cc0b6d8-f384-11e6-8c14-b44e8a632a81.png)  
 
 This method of coloring is **Relevant_Coloring** and is inspired from [a scene in Person of Interest](https://goo.gl/photos/s8YpQL1eBxSYwCWS7) and ADB Logs on a phone (Log types like E for Error, F for Fatal etc.)
 
