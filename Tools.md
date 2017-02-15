@@ -1,5 +1,7 @@
 Tools. Setting up the Build Environment and making the System ready to build Android.  
 
+![Tools](https://cloud.githubusercontent.com/assets/14874906/22964655/bbbc3e20-f37f-11e6-8727-90e36b735479.png)
+
 This function helps the user to make his/her System ready for building Android. Tools provided by ScriBt are...  
 
 ###Install Build Dependencies  
