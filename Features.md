@@ -1,6 +1,6 @@
 #What do the colors mean ?
 
-![Colors](https://cloud.githubusercontent.com/assets/14874906/20798870/6f6693e0-b806-11e6-81cc-9bde431a4e5a.png)
+![Colors](https://cloud.githubusercontent.com/assets/14874906/22965623/7cc0b6d8-f384-11e6-8c14-b44e8a632a81.png)
 
 [!] in..
 
@@ -74,6 +74,8 @@ ScriBt would display the available automation config files, select the one you w
 
 This feature (available under 'tools') allows ScriBt to be executed under any directory by adding it's working directory under PATH  
 
+![ScriBtofy](https://cloud.githubusercontent.com/assets/14874906/22964656/bbc012d4-f37f-11e6-9813-599d2c29dbb8.png)
+
 What it does ?  
 1. Creates a file '.scribt' under ${HOME} directory  
 2. Adds this code: ```export PATH=/wherever/is/ScriBt:$PATH```  
@@ -140,7 +142,4 @@ Message comes up on the start of execution, and can be changed by myself. This w
 
 Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) branch  
 
-```[!] Important Message```  
-
-```On 'master' branch:```  
-```Things are alright, bugs from v1.61 have been smashed!```  
+![Action!](https://cloud.githubusercontent.com/assets/14874906/22964650/bb9bea26-f37f-11e6-92f7-07fb9202b708.png)
