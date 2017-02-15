@@ -34,4 +34,6 @@ Some more Explanatory Pages...
 
 [Features of ScriBt](https://github.com/a7r3/ScriBt/wiki/Features)
 
+[Kernel Building](https://github.com/a7r3/ScriBt/wiki/Building-Kernel)
+
 #Happy ScriBting!
