@@ -1,8 +1,10 @@
-**Documentation - WiP**
+**Documentation - Almost done**
 
 ##Steps involved in building a Kernel include
 
-###Pointing ScriBt to the Kernel Source
+###0. Pointing ScriBt to the Kernel Source
+
+**Enter the location of the Kernel Source from '/' (Root)**  
 
 ###1. Setting up the Defconfig
 
@@ -26,7 +28,7 @@ Ex.
 
 ##2. Setting up the Toolchain
 
-User is prompted to enter the path to the Kernel Toolchain. After entering the path, a check for finding the Toolchain binaries is performed, and the Toolchain prefix is shown after the check is successful.  
+User is prompted to enter the path to the Kernel Toolchain. **User has to mention the location from '/'**. After entering the path, a check for finding the Toolchain binaries is performed, and the Toolchain prefix is shown after the check is successful.  
 
 Collection of these prompts are required to setup the CROSS_COMPILE variable which points to the path of Kernel Toolchain  
 
