@@ -1,6 +1,6 @@
 #What do the colors mean ?
 
-![Colors](https://cloud.githubusercontent.com/assets/14874906/22965623/7cc0b6d8-f384-11e6-8c14-b44e8a632a81.png)  
+![Colors](https://cloud.githubusercontent.com/assets/14874906/22984750/60463530-f3cc-11e6-9178-c543db2f999a.png)  
 
 This method of coloring is **Relevant_Coloring** and is inspired from [a scene in Person of Interest](https://goo.gl/photos/s8YpQL1eBxSYwCWS7) and ADB Logs on a phone (Log types like E for Error, F for Fatal etc.)
 
