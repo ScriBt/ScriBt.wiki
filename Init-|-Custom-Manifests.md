@@ -60,6 +60,10 @@ Where **revision** is the default branch of a Repository in this Organization to
 
 Here, the Remote is 'cm' whose Fetch URL is https://github.com/LineageOS. `repo` searches for this name under this Fetch tag.
 
+This line is interpreted as...
+
+Sync the project which is located at `https://github.com/LineageOS/android_packages_apps_Snap` and whose revision/branch is `cm-14.1` to the path `packages/apps/Snap`
+
 ###2. Adding a Repository
 
 You can add a Repository in this Format...
@@ -102,7 +106,7 @@ Suppose you don't want a particular repository to be Synced from the ROM's manif
 
 > Add a **project** tag to add the repository as a replacement
 
-This order has to be followed. XMLs are interpreted in an up->down manner
+This order has to be followed, because XMLs are interpreted in an up->down manner
 
 If you don't remove the project (or swap the order stated above), and only add the project which syncs to the same path, then 'repo' would throw this error...
 
