@@ -7,10 +7,10 @@ where <name> would be the directory under which ScriBt would be cloned
 
 ##Usage
 
-![Usage](https://cloud.githubusercontent.com/assets/14874906/21643677/a6cbf118-d2af-11e6-9184-de2d59d3d8e4.png)
+![Usage](https://cloud.githubusercontent.com/assets/14874906/23545846/fc7e1406-0022-11e7-89ed-5e174f536a5c.png)
 
 **Version**
 
-![Version](https://cloud.githubusercontent.com/assets/14874906/21643546/df1b646e-d2ae-11e6-9157-58eebeaf34dd.png)
+![Version](https://cloud.githubusercontent.com/assets/14874906/23545847/fca1231a-0022-11e7-8cfc-a3e296368dce.png)
 
 Identical to Projekt's title on XDA Forum thread
