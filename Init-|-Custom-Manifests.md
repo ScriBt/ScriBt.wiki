@@ -2,7 +2,9 @@ This is the First step to start off with.
 
 This Action Initializes the ROM's manifest, which consists of a list of Repositories to be Synced.
 
-**Referencing another ROM Source while syncing another**. This is a great Bandwidth/Disk Space Saver option provided by `repo`. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
+**Referencing another ROM Source while syncing another**  
+
+This is a great Bandwidth/Disk Space Saver option provided by `repo`. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
 
 #Custom Manifests :
 
@@ -49,22 +51,22 @@ To add a Remote, you need to enter this code in the Custom Manifest
 It can also be used for Creating **Aliases** from Several Repos. For example, to add the CM Repository as a remote...
 
 ```<remote  name="cm"
-            fetch="https://github.com/CyanogenMod"
+            fetch="https://github.com/LineageOS"
             revision="cm-14.1" />```
 
 Where **revision** is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned for projects.
 
 `<project name="android_apps_packages_Snap" remote="cm" revision="cm-14.1" />`
 
-Here, the Remote is 'cm' whose Fetch URL is https://github.com/CyanogenMod. repo searches for this name under this Fetch tag.
+Here, the Remote is 'cm' whose Fetch URL is https://github.com/LineageOS. `repo` searches for this name under this Fetch tag.
 
 ###2. Adding a Repository
 
 You can add a Repository in this Format...
 
-For eg. https://github.com/CyanogenMod/android_device_google_marlin (Google Pixel Device Tree) can be added in this way
+For eg. https://github.com/LineageOS/android_device_google_marlin (Google Pixel Device Tree) can be added in this way
 
-`<project name="CyanogenMod/android_device_google_marlin" path="device/google/marlin" remote="github" revision="cm-14.1" />`
+`<project name="LineageOS/android_device_google_marlin" path="device/google/marlin" remote="github" revision="cm-14.1" />`
 
 ####Tag's Parameters Explained
 
@@ -82,9 +84,13 @@ For eg. https://github.com/CyanogenMod/android_device_google_marlin (Google Pixe
 
 A Project can be removed by Specifying its repository name in this format
 
-Ex. https://github.com/CyanogenMod/android_packages_apps_Trebuchet can be removed in this way
+Ex. https://github.com/LineageOS/android_packages_apps_Trebuchet is present in the ROM Manifest as...
 
-`<remove-project name="CyanogenMod/android_packages_apps_Trebuchet" />`
+`<project path="packages/apps/Trebuchet" name="LineageOS/android_packages_apps_Trebuchet" />`
+
+It can be removed by specifying its `name` in your Custom Manifest, by this way
+
+`<remove-project name="LineageOS/android_packages_apps_Trebuchet" />`
 
 This Action cancels the syncing of this Project and Removes the checked out Output on Completion of Sync.
 
