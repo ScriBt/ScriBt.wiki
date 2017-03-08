@@ -122,7 +122,7 @@ Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) 
 
 #Patch Manager
 
-**Every ROM compilation aren't bound to be Successful :rofl: **, Changes in the
+**Every ROM compilation aren't bound to be Successful** :rofl:. Changes in the
 source occur time to time, and eventually are merged as commits to the respective Repository.
 
 ScriBt removes the hassle of "**What changes did I make for Previous Successful build ? :thinking:**"
