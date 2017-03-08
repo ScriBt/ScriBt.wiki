@@ -128,6 +128,8 @@ source occur time to time, and eventually are merged as commits to the respectiv
 ScriBt removes the hassle of "**What changes did I make for Previous Successful build ? :thinking:**"
 by the Patch Manager Feature
 
+![Patch Manager](https://cloud.githubusercontent.com/assets/14874906/23702774/b76963c6-0422-11e7-817e-7e38318bda0e.png)
+
 ##How does it work ?
 
 After making the changes in the source, as well as getting a Successfully compiled build, the
@@ -143,7 +145,10 @@ If the user wants to make use of the Patch in ScriBt's Patch Manager, he/she has
 Patch File inside these directories inside Working Directory.
 
 `device/[VENDOR]/[CODENAME]/patch`  
-OR
+OR  
 `patch`  
 
-**The patch files would be detected ONLY if it is present inside these directories**
+###Notes
+
+* The patch files would be detected **ONLY** if it is present inside above specified directories
+* The repositories which are synced with `repo` are considered as "Search for Changes" directories for Patch Creator. This means that Patches are not generated for repositories which were not synced by `repo` (`git clone`, `ZIP Download` sources are not considered).
