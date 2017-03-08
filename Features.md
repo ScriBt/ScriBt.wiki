@@ -119,3 +119,31 @@ Message comes up on the start of execution, and can be changed by myself. This w
 Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) branch  
 
 ![Action!](https://cloud.githubusercontent.com/assets/14874906/22964650/bb9bea26-f37f-11e6-92f7-07fb9202b708.png)
+
+#Patch Manager
+
+**Every ROM compilation started by the Developer aren't bound to be Successful**, Changes in the
+source occur time to time, and eventually are merged as commits to the respective Repository.
+
+ScriBt removes the hassle of "What changes did I make for Previous Successful build ? :thinking:"
+by the Patch Manager Feature
+
+##How does it work ?
+
+After making the changes in the source, as well as getting a Successfully compiled build, the
+user can make use of this feature to generate a Combined Patch file which consists of all the changes the
+user has made.
+
+One thing to note is that this Patch can be re-applied by ScriBt, by Using the same feature.
+
+Patch Destination can be under user-desired directory, with a user-desired name for the patch
+make sure the directory exists.
+
+If the user wants to make use of the Patch in ScriBt's Patch Manager, he/she has to place the
+Patch File inside these directories inside Working Directory.
+
+`device/[VENDOR]/[CODENAME]/patch`
+OR
+`patch`
+
+**The patch files would be detected ONLY if it is present inside these directories**
