@@ -125,7 +125,7 @@ Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) 
 **Every ROM compilation started by the Developer aren't bound to be Successful**, Changes in the
 source occur time to time, and eventually are merged as commits to the respective Repository.
 
-ScriBt removes the hassle of "What changes did I make for Previous Successful build ? :thinking:"
+ScriBt removes the hassle of "**What changes did I make for Previous Successful build ? :thinking:**"
 by the Patch Manager Feature
 
 ##How does it work ?
@@ -142,8 +142,8 @@ make sure the directory exists.
 If the user wants to make use of the Patch in ScriBt's Patch Manager, he/she has to place the
 Patch File inside these directories inside Working Directory.
 
-`device/[VENDOR]/[CODENAME]/patch`
+`device/[VENDOR]/[CODENAME]/patch`  
 OR
-`patch`
+`patch`  
 
 **The patch files would be detected ONLY if it is present inside these directories**
