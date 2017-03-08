@@ -122,7 +122,7 @@ Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) 
 
 #Patch Manager
 
-**Every ROM compilation started by the Developer aren't bound to be Successful**, Changes in the
+**Every ROM compilation aren't bound to be Successful :rofl: **, Changes in the
 source occur time to time, and eventually are merged as commits to the respective Repository.
 
 ScriBt removes the hassle of "**What changes did I make for Previous Successful build ? :thinking:**"
@@ -132,20 +132,22 @@ by the Patch Manager Feature
 
 ##How does it work ?
 
-After making the changes in the source, as well as getting a Successfully compiled build, the
-user can make use of this feature to generate a Combined Patch file which consists of all the changes the
-user has made.
+* After making the changes in the source, as well as getting a Successfully compiled build, the
+user can make use of this feature to generate a *Combined Patch file* which consists of all the changes the
+user has made.  
 
-One thing to note is that this Patch can be re-applied by ScriBt, by Using the same feature.
+* One thing to note is that this Patch can be re-applied by ScriBt, by Using the Patch Manager  
 
-Patch Destination can be under user-desired directory, with a user-desired name for the patch
+* Patch Destination can be under user-desired directory, with a user-desired name for the patch
 make sure the directory exists.
 
-If the user wants to make use of the Patch in ScriBt's Patch Manager, he/she has to place the
+* If the user wants to make use of the Patch in ScriBt's Patch Manager, he/she has to place the
 Patch File inside these directories inside Working Directory.
 
 `device/[VENDOR]/[CODENAME]/patch`  
+
 OR  
+
 `patch`  
 
 ###Notes
