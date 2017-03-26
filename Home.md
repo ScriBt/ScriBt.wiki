@@ -1,6 +1,6 @@
 ![ScriBt Banner](https://camo.githubusercontent.com/5cec6457504eb9c4651db6a22c48414a083215e7/687474703a2f2f692e696d6775722e636f6d2f357039376639692e706e673f32)
 
-#About Projekt ScriBt
+# About Projekt ScriBt
 
 Projekt ScriBt, is an attempt to Automate Android ROM building from Source, By a Series of Prompts, which does the task as well as make it Understandable so that the user could try it by himself/herself manually. It helps the user in performing the Entire procedure required to build an Android ROM from Source.
 
