@@ -1,10 +1,10 @@
-#What do the colors mean ?
+# What do the colors mean ?
 
 ![Colors](https://cloud.githubusercontent.com/assets/14874906/22984750/60463530-f3cc-11e6-9178-c543db2f999a.png)  
 
 This method of coloring is **Relevant_Coloring** and is inspired from [a scene in Person of Interest](https://goo.gl/photos/s8YpQL1eBxSYwCWS7) and ADB Logs on a phone (Log types like E for Error, F for Fatal etc.)
 
-#Automation Notes
+# Automation Notes
 
 Users can add their own commands in the default sequence ( I do it )
 
@@ -37,7 +37,7 @@ ScriBt would display the available automation config files, select the one you w
 
 ![Automation menu](https://cloud.githubusercontent.com/assets/14874906/21285113/9e940f2a-c455-11e6-99ab-f33bfd3094d3.png)  
 
-#####Functions that can be automated
+##### Functions that can be automated
 
 * sync
 * pre_build **^**
@@ -46,7 +46,7 @@ ScriBt would display the available automation config files, select the one you w
 
 **^** - The Device Tree must be Compatible with the ROM you're building (Extra Toolchain Configs, Overlays etc. **ROMNIS-fying is taken care of in Point 3b** ) Else, Issues :) :P
 
-#ScriBtofy
+# ScriBtofy
 
 This feature (available under 'tools') allows ScriBt to be executed under any directory by adding it's working directory under PATH  
 
@@ -110,7 +110,7 @@ CID="lol";
 cherrypick "$DIR" "$URL" "$CID"
 ```
 
-#ScriBtStatus
+# ScriBtStatus
 
 **ScriBt provides a brief status of itself, which is specific to the version the user is running**
 
@@ -120,7 +120,7 @@ Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) 
 
 ![Action!](https://cloud.githubusercontent.com/assets/14874906/22964650/bb9bea26-f37f-11e6-92f7-07fb9202b708.png)
 
-#Patch Manager
+# Patch Manager
 
 **Every ROM compilation aren't bound to be Successful** :rofl:. Changes in the
 source occur time to time, and eventually are merged as commits to the respective Repository.
@@ -130,7 +130,7 @@ by the Patch Manager Feature
 
 ![Patch Manager](https://cloud.githubusercontent.com/assets/14874906/23702774/b76963c6-0422-11e7-817e-7e38318bda0e.png)
 
-##How does it work ?
+## How does it work ?
 
 * After making the changes in the source, as well as getting a Successfully compiled build, the
 user can make use of this feature to generate a *Combined Patch file* which consists of all the changes the
@@ -152,7 +152,7 @@ OR
 
 `patch`  
 
-###Notes
+### Notes
 
 * The patch files would be detected **ONLY** if it is present inside above specified directories
 * The repositories which are synced with `repo` are considered as "Search for Changes" directories for Patch Creator. This means that Patches are not generated for repositories which were not synced by `repo` (`git clone`, `ZIP Download` sources are not considered).
