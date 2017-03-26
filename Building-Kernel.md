@@ -1,12 +1,12 @@
 **Documentation - Almost done**
 
-##Steps involved in building a Kernel include
+## Steps involved in building a Kernel include
 
-###0. Pointing ScriBt to the Kernel Source
+### 0. Pointing ScriBt to the Kernel Source
 
 **Enter the location of the Kernel Source from '/' (Root)** 
  
-###1. Setting up the Defconfig
+### 1. Setting up the Defconfig
 
 Kernel Definition Config (defconfig) is a complete set of Kernel parameters which allow the Kernel's buildsystem to build the kernel with the specified parameters.  
 
@@ -28,7 +28,7 @@ Ex.
 
 ![Where am I ?](https://cloud.githubusercontent.com/assets/14874906/22977730/df14ce38-f3b5-11e6-889b-32094f997081.png)  
 
-##2. Setting up the Toolchain
+## 2. Setting up the Toolchain
 
 User is prompted to enter the path to the Kernel Toolchain. **User has to mention the location from '/'**. After entering the path, a check for finding the Toolchain binaries is performed, and the Toolchain prefix is shown after the check is successful.  
 
@@ -38,7 +38,7 @@ Collection of these prompts are required to setup the CROSS_COMPILE variable whi
 
 ![TC](https://cloud.githubusercontent.com/assets/14874906/22977778/17ab6df6-f3b6-11e6-9597-1ad1ac5ad67e.png)  
 
-##3. Cleaning the Kernel source  
+## 3. Cleaning the Kernel source  
 
 There are two ways (based on their extent) of cleaning a Linux (or Android) Kernel source  
 
@@ -52,6 +52,6 @@ This option, in addition with performing `clean` also cleans the Kernel configur
 
 ![Clean it](https://cloud.githubusercontent.com/assets/14874906/22977803/30ce50dc-f3b6-11e6-9460-015cd1091f31.png)  
 
-##4. Building the Kernel
+## 4. Building the Kernel
 
 Starts building the Kernel with the provided parameters.
