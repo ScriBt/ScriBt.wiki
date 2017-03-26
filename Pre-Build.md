@@ -15,7 +15,7 @@ Making an **Interactive Makefile** under the Device Tree (Identifiable by ROMs B
   ```ifneq ($(ROMNIS_BUILD),)
      all_product_configs := $(shell ls device/*/$(ROMNIS_BUILD)/ROMNIS.mk)```
 
-###Device Types
+### Device Types
 
 Device Type is asked when mentioning Device Details on Pre-Build. Choosing Device type builds Device-Specific Modules and things. Best Example of this is the Bootanimation Variants (...based on Resolution)
 
