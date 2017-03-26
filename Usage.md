@@ -1,11 +1,11 @@
-##Cloning ScriBt
+## Cloning ScriBt
 (Enter this in the terminal)
 
 ```git clone https://github.com/a7r3/ScriBt -b master <name>```
 
 where <name> would be the directory under which ScriBt would be cloned
 
-##Usage
+## Usage
 
 ![Usage](https://cloud.githubusercontent.com/assets/14874906/23545847/fca1231a-0022-11e7-8cfc-a3e296368dce.png)
 
