@@ -6,13 +6,13 @@ This Action Initializes the ROM's manifest, which consists of a list of Reposito
 
 This is a great Bandwidth/Disk Space Saver option provided by `repo`. If you have a ROM Source already synced (.repo folder should be present), then Referencing that ROM's Source location would check for Sources which are already Synced in that Source, and skips syncing those repositories, thus saving both Time and Bandwidth required to download it.
 
-#Custom Manifests :
+# Custom Manifests :
 
 Custom Manifests (popularly called `local manifests`) act as an Addition to the Repositories mentioned in the ROM's manifest. Users can Add their Device Specific Repositories (and some manifest operations) so that it gets Synced with the ROM's repositories. It is written in XML.
 
 These manifests should be made under .repo/local_manifests folder. Name of the manifest can be user-desired, default is local_manifest.xml
 
-##Basic Syntax of a Manifest (XML)
+##  Basic Syntax of a Manifest (XML)
 
 `<?xml version="1.0" encoding="UTF-8"?>`  
 `<manifest>`  
@@ -30,9 +30,9 @@ Statements
 ..  
 L3 -> `manifest` end tag  
 
-##Operations that can be performed with a Custom Manifest
+## Operations that can be performed with a Custom Manifest
 
-###1. Adding a Remote
+### 1. Adding a Remote
 
 A Remote is any Repository Hosting Website/System. Some of the popular Hosting Systems are...
 
@@ -64,7 +64,7 @@ This line is interpreted as...
 
 Sync the project which is located at `https://github.com/LineageOS/android_packages_apps_Snap` and whose revision/branch is `cm-14.1` to the path `packages/apps/Snap`
 
-###2. Adding a Repository
+### 2. Adding a Repository
 
 You can add a Repository in this Format...
 
@@ -72,7 +72,7 @@ For eg. https://github.com/LineageOS/android_device_google_marlin (Google Pixel 
 
 `<project name="LineageOS/android_device_google_marlin" path="device/google/marlin" remote="github" revision="cm-14.1" />`
 
-####Tag's Parameters Explained
+#### Tag's Parameters Explained
 
 **No parameters should contain spaces in it.**
 
@@ -84,7 +84,7 @@ For eg. https://github.com/LineageOS/android_device_google_marlin (Google Pixel 
 
 `remote` -> Remote acts an alias to a GitHub Organization / any Repository Hosting Service
 
-###3. Removing a Repository
+### 3. Removing a Repository
 
 A Project can be removed by Specifying its repository name in this format
 
@@ -98,7 +98,7 @@ It can be removed by specifying its `name` in your Custom Manifest, by this way
 
 This Action cancels the syncing of this Project and Removes the checked out Output on Completion of Sync.
 
-###4. Replacing a Repository
+### 4. Replacing a Repository
 
 Suppose you don't want a particular repository to be Synced from the ROM's manifest, instead, you want to sync it from another Location/Organization, then you can do this.
 
