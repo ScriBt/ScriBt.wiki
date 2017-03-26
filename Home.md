@@ -36,4 +36,4 @@ Some more Explanatory Pages...
 
 [Kernel Building](https://github.com/a7r3/ScriBt/wiki/Building-Kernel)
 
-#Happy ScriBting!
+# HappyScriBting!
