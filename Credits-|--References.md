@@ -1,4 +1,4 @@
-##Credits
+## Credits
 
 Projekt ScriBt has come all the way along till here, and many people deserve credits for it...
 
@@ -18,7 +18,7 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 
 [XDA-Developers' Forums](https://forum.xda-developers.com) - For making it Popular to the Public!
 
-##Bash Resources
+## Bash Resources
 
 [StackOverflow](https://stackoverflow.com) - For being my Teacher
 
