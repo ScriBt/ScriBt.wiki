@@ -1,5 +1,5 @@
 * **Jack** was introduced as a **Toolchain** from MarshMallow onwards for **Apps and Frameworks**.
-    - Uses a Java VM for compilation of Java Source Code (.java) to '.dex' (**D**alvik **Ex**ecutable) files
+    - Uses a Java VM for compilation of Java Source Code '.java' to '.dex' (**D**alvik **Ex**ecutable) files
     - Recommended for Systems with >8GB RAM.
     - Systems with 4GB RAM can use it too, but it may cause lag during compilation, so using Swap is recommended for such users.
 
@@ -21,7 +21,7 @@ So, the ways of building Android are...
     - **without** Jack Toolchain (Till Nougat)
 * Using **Ninja** Build System
     - **with** Jack Toolchain (Nougat onwards)
-    - **without** Jack Toolchain (Nougat onwards) - _Reported Non-Working by Users_
+    - **without** Jack Toolchain (Nougat onwards) - _Reported Non-Working by Developers_
 
 ## Setting up Android BuildSystem Environment
 
