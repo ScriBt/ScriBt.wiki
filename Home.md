@@ -2,7 +2,7 @@
 
 # About Projekt ScriBt
 
-Projekt ScriBt, is an attempt to Automate Android ROM building from Source, By a Series of Prompts, which does the task as well as make it Understandable so that the user could try it by himself/herself manually. It helps the user in performing the Entire procedure required to build an Android ROM from Source.
+**Projekt ScriBt** is an attempt to Automate Android ROM building from Source, by a series of **prompts**, which does the task as well as **make it understandable** so that the user could try it by himself/herself manually. It helps the user in performing the Entire procedure required to build an Android ROM from Source.
 
 **Started on 07th May, 2016 and Publicly Released on 19th November, 2016 on [XDA-Developers](http://forum.xda-developers.com/chef-central/android/guide-tool-projekt-scribt-v1-33-t3503018)**
 
