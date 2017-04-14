@@ -12,8 +12,8 @@ Making an **Interactive Makefile** under the Device Tree (Identifiable by ROMs B
 
   ```# A ROMNIS build needs only the ROMNIS product makefiles.```
 
-  ```ifneq ($(ROMNIS_BUILD),)
-     all_product_configs := $(shell ls device/*/$(ROMNIS_BUILD)/ROMNIS.mk)```
+  ```ifneq ($(ROMNIS_BUILD),)```
+     ```all_product_configs := $(shell ls device/*/$(ROMNIS_BUILD)/ROMNIS.mk)```
 
 ### Device Types
 
