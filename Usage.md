@@ -1,7 +1,7 @@
 ## Cloning ScriBt
 (Enter this in the terminal)
 
-```git clone https://github.com/a7r3/ScriBt -b master <name>```
+```git clone https://github.com/ScriBt/ScriBt -b master <name>```
 
 where <name> would be the directory under which ScriBt would be cloned
 
