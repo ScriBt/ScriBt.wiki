@@ -4,6 +4,18 @@
 
 This method of coloring is **Relevant_Coloring** and is inspired from [a scene in Person of Interest](https://goo.gl/photos/s8YpQL1eBxSYwCWS7) and ADB Logs on a phone (Log types like E for Error, F for Fatal etc.)
 
+# Command Explanations
+
+ScriBt explains any relevant command possible to the user in a easily understandable representation.
+
+Each command is explained, parameter by parameter
+
+**Preview:**
+
+![cmdprex](https://cloud.githubusercontent.com/assets/14874906/25778882/e1828b44-3328-11e7-9ae8-38acf71cfa2b.png)
+
+This feature fulfils the aspect "Easy and Understandable" :smile:  
+
 # Automation Notes
 
 Users can add their own commands in the default sequence ( I do it )
@@ -16,10 +28,10 @@ Enter this code in that file
 
 `AUTOMATOR="true_dat";`
 
-This makes itself detectable by ScriBt  
+ScriBt can detect it's AutoConfig file by this line  
 Now, fill the Information with reference to this File  
 
-[vars.ScriBt](https://gist.github.com/a7r3/9fdbf9cca66c339cc87858960149ac09)  
+[variable_list.rc](https://github.com/ScriBt/ScriBt-examples/blob/master/variable_list.rc)  
 
 Everything you think would be used by ScriBt should be filled.
 
@@ -30,7 +42,7 @@ Everything you think would be used by ScriBt should be filled.
 2. Enter this on Terminal to Start with Automation
 
 ```
-bash ROM.sh automate
+bash ./ROM.sh automate
 ```
 
 ScriBt would display the available automation config files, select the one you want to execute, It'd do it for you. It's pretty much similar to a lunch menu on Android
@@ -83,7 +95,9 @@ If the HEAD of Local Clone and HEAD of Remote Clone is different, then ScriBt no
 **ROM.sh** force-downloads upScriBt.sh from 'master' branch.
 **upScriBt.sh then checks updates** on the basis of the above Procedure
 
-upScriBt works for both 'master' and 'staging' branches. If Branch name is different, then It won't update.
+**Based on Git Tag/Releases System - for messages to appear on ScriBt as well as in Github**
+
+upScriBt works only for `master` branch. If Branch name is different, then it won't update.
 
 # Automated Cherry-Picking
 
@@ -109,16 +123,6 @@ URL="bar";
 CID="lol";
 cherrypick "$DIR" "$URL" "$CID"
 ```
-
-# ScriBtStatus
-
-**ScriBt provides a brief status of itself, which is specific to the version the user is running**
-
-Message comes up on the start of execution, and can be changed by myself. This would be an instant way of communicating to the user about the version he/she is currently running.  
-
-Messages are stored on the [status](https://github.com/a7r3/ScriBt/tree/status) branch  
-
-![Action!](https://cloud.githubusercontent.com/assets/14874906/22964650/bb9bea26-f37f-11e6-92f7-07fb9202b708.png)
 
 # Patch Manager
 
