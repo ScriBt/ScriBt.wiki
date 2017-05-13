@@ -14,7 +14,7 @@ Each command is explained, parameter by parameter
 
 ![cmdprex](https://cloud.githubusercontent.com/assets/14874906/25778882/e1828b44-3328-11e7-9ae8-38acf71cfa2b.png)
 
-This feature fulfils the aspect "Easy and Understandable" :smile:  
+This feature fulfils the aspect _"Easy and Understandable"_ :smile:  
 
 # Automation Notes
 
@@ -35,9 +35,11 @@ Now, fill the Information with reference to this File
 
 Everything you think would be used by ScriBt should be filled.
 
-**There's an example file to make things simple**
+**There's an example Automation Config to make things simple**
 
-[cm_huashan.rc](https://gist.github.com/a7r3/3a25437701b844e302b36333c054feb3)  
+[lineage_huashan.rc](https://github.com/ScriBt/ScriBt-Examples/blob/master/lineage_huashan.rc)
+
+_Want some more ? Head over to [ScriBt-Examples](https://github.com/ScriBt/ScriBt-Examples) repo for more Automation Configs_
 
 2. Enter this on Terminal to Start with Automation
 
