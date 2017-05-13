@@ -1,6 +1,11 @@
-#WIP
+# WIP
 
-ScriBt is 'shellcheck'ed on every Push/PullReqMerge
+ScriBt is `shellcheck` ed on every Push/PullReqMerge, automated by TravisCI.  
+
+**Thanks to this work** - https://github.com/koalaman/shellcheck  
+That this has been made possible.
+
+**Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
 
 ## Suppressed Flags
 
