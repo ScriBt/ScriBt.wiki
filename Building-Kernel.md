@@ -20,11 +20,11 @@ Ex. ```viskan_huashan_defconfig``` ```huashan_defconfig``` ```huashan_akernel_de
 Since a kernel can be with multiple CPU architectures for a device, ScriBt mentions the complete path of the DefConfig from the source tree, which also contains the CPU architecture. User can select any defconfig keeping in mind that they are selecting the correct Architecture too  
 
 Ex.  
-1. arch/arm/configs/board_device_defconfig  
-2. arm/arm64/defconfigs/board_device_defconfig  
+1. arch/**arm**/configs/board_device_defconfig  
+2. arm/**arm64**/defconfigs/board_device_defconfig  
 
-1 would select the defconfig with the CPU Architecture as ARM  
-2 would select the defconfig with the CPU architecture as ARM64  
+1 would select the defconfig with the CPU Architecture as **ARM**  
+2 would select the defconfig with the CPU architecture as **ARM64**  
 
 ![Where am I ?](https://cloud.githubusercontent.com/assets/14874906/22977730/df14ce38-f3b5-11e6-889b-32094f997081.png)  
 
