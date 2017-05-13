@@ -9,6 +9,7 @@ That this has been made possible.
 You can check this page to know the current status of ScriBt
 
 Statuses : ![build | passing](https://img.shields.io/badge/build-passing-brightgreen.svg)  OR  ![build | failing](https://img.shields.io/badge/build-failing-red.svg)  
+
 **Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
 
 ## Suppressed Flags
