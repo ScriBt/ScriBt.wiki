@@ -19,19 +19,19 @@ Any other Error flag pops up and the Build fails.
 
 ### ROM.sh    
 
-**SC2016** -  some grep commands in ScriBt required to keep the `$` literal
-**SC2030** -  variables in subshell are counter variables, no requirement of them is needed
-**SC2031** -  ^^
-**SC2046** -  In most of the cases, splitting is necessary
-**SC2086** -  ^^
-**SC2119** -  Coding style *shrugs*
-**SC2120** -  ^^
-**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not openly set in ScriBt
-**SC2155** -  Return values doesn't matter
+**SC2016** -  some grep commands in ScriBt required to keep the `$` literal  
+**SC2030** -  variables in subshell are counter variables, no requirement of them is needed  
+**SC2031** -  ^^  
+**SC2046** -  In most of the cases, splitting is necessary  
+**SC2086** -  ^^  
+**SC2119** -  Coding style *shrugs*  
+**SC2120** -  ^^  
+**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not openly set in ScriBt  
+**SC2155** -  Return values doesn't matter for exports  
 
 ### ROM.rc
 
-**SC2034** -  Variables are made use of in ROM.sh - ROM.rc is a companion
+**SC2034** -  Variables are made use of in ROM.sh - ROM.rc is a companion  
 **SC2153** - 
 **SC2154** -  
 
