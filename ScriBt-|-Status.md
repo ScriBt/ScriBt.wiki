@@ -29,6 +29,8 @@ Any other Error/Warning flag pops up and the Build fails.
 **SC2046** -  In most of the cases, splitting is necessary  
 **SC2086** -  ^^ e.g. Command and its parameters are to be split
 
+<hr>
+
 **SC2119** -  mah coding style  ¯\\\_(ツ)_/¯    
 **SC2120** -  Same reason as above  
 
@@ -41,10 +43,14 @@ function <function_name>()
 } # <function_name>
 ```
 
+<hr>
+
 **SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
 
 **Normal Assignment** : `VAR="Value";`  
 `shut_my_mouth` **Assignment** : `SB${SOMETHING} <- "Value"`  
+
+<hr>
 
 **SC2154** -  Same reason as SC2153  
 
