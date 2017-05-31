@@ -10,7 +10,7 @@ You can check this page to know the current status of ScriBt
 
 **Status** : ![build | passing](https://img.shields.io/badge/build-passing-brightgreen.svg)  OR  ![build | failing](https://img.shields.io/badge/build-failing-red.svg)  
 
-We get the Build Status to be passing before shipping it (to master).  
+**We get the Build Status to be passing before shipping it (to master).**  
 
 **Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
 
@@ -19,9 +19,11 @@ We get the Build Status to be passing before shipping it (to master).
 These warning flags by `shellcheck` have been suppressed with the reason for each flag shown below  
 Any other Error/Warning flag pops up and the Build fails.
 
+Information on these flags can be viewed in the ShellCheck Wiki, selecting the flag will open up a Wiki Page on that Flag
+
 ## ROM.sh    
 
-**SC2016** -  for keeping the `$` literal in some commands 
+[**SC2016**](https://github.com/koalaman/shellcheck/wiki/SC2016) -  for keeping the `$` literal in some commands 
 
 **SC2030** -  Variables used in Subshell aren't used   
 **SC2031** -  ^^  
