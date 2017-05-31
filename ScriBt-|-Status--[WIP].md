@@ -10,32 +10,60 @@ You can check this page to know the current status of ScriBt
 
 **Status** : ![build | passing](https://img.shields.io/badge/build-passing-brightgreen.svg)  OR  ![build | failing](https://img.shields.io/badge/build-failing-red.svg)  
 
+We get the Build Status to be passing before shipping it (to master).  
+
 **Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
 
 ## Suppressed Flags
 
 These warning flags by `shellcheck` have been suppressed with the reason for each flag shown below  
-Any other Error flag pops up and the Build fails.
+Any other Error/Warning flag pops up and the Build fails.
 
 ### ROM.sh    
 
-**SC2016** -  some grep commands in ScriBt required to keep the `$` literal  
-**SC2030** -  variables in subshell are counter variables, no requirement of them is needed  
+**SC2016** -  some grep commands in ScriBt require to keep the `$` literal  
+
+**SC2030** -  Variables used in Subshell aren't used   
 **SC2031** -  ^^  
+
 **SC2046** -  In most of the cases, splitting is necessary  
-**SC2086** -  ^^  
+**SC2086** -  ^^ e.g. Command and its parameters are to be split
+
 **SC2119** -  Coding style *shrugs*  
-**SC2120** -  ^^  
-**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not openly set in ScriBt  
-**SC2155** -  Return values doesn't matter for exports  
+**SC2120** -  Same reason as above  
+
+Common syntax for functions  
+
+```
+function <function_name>()
+{
+ ...
+} # <function_name>
+```
+
+**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
+
+**Normal Assignment** : `VAR="Value";`  
+`shut_my_mouth` **Assignment** : `SB${SOMETHING} <- "Value"`  
+
+**SC2154** -  Same reason as SC2153  
+
+**SC2155** -  Nothing required to do with return values  
 
 ### ROM.rc
 
-**SC2034** -  Variables are made use of in ROM.sh - ROM.rc is a companion  
-**SC2153** - 
-**SC2154** -  
+**SC2034** -  Variables are used in ROM.sh - ROM.rc is basically a companion script  
+
+**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
+
+**SC2154** -  Variables that are referenced are assigned in ROM.sh  
 
 ### upScriBt.sh
 
-**SC1083** -  
-**SC2086** -  
+**SC2086** -  In most of the cases, splitting is necessary  
+
+### Common Flags
+
+**SC2164** -  Variables are set by ScriBt, and not the user. Therefore, no fallback is required
+
+**SC1090** -  Most of the files which are `source`d are System Files
