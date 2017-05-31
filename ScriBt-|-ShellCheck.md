@@ -26,7 +26,7 @@ Information on these flags can be viewed in the ShellCheck Wiki, selecting the f
 [**SC2016**](https://github.com/koalaman/shellcheck/wiki/SC2016) -  for keeping the `$` literal in some commands 
 
 [**SC2030**](https://github.com/koalaman/shellcheck/wiki/SC2030) -  Variables used in Subshell aren't used   
-**SC2031** -  ^^  
+[**SC2031**](https://github.com/koalaman/shellcheck/wiki/SC2031) -  ^^  
 
 [**SC2046**](https://github.com/koalaman/shellcheck/wiki/SC2046) -  In most of the cases, splitting is necessary  
 [**SC2086**](https://github.com/koalaman/shellcheck/wiki/SC2086) -  ^^ e.g. Command and its parameters are to be split
