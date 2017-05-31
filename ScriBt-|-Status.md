@@ -29,7 +29,7 @@ Any other Error/Warning flag pops up and the Build fails.
 **SC2046** -  In most of the cases, splitting is necessary  
 **SC2086** -  ^^ e.g. Command and its parameters are to be split
 
-**SC2119** -  mah coding style  ¯\\_(ツ)_/¯    
+**SC2119** -  mah coding style  ¯\\\_(ツ)_/¯    
 **SC2120** -  Same reason as above  
 
 Common syntax for functions  
