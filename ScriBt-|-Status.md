@@ -1,3 +1,5 @@
+![derpLife](https://cloud.githubusercontent.com/assets/14874906/26635154/736e11e8-4636-11e7-8581-d849519e09bd.png)
+
 ScriBt is `shellcheck` ed on every Push/PullReqMerge, automated by TravisCI.  
 
 **Thanks to this work** - https://github.com/koalaman/shellcheck  
@@ -19,7 +21,7 @@ Any other Error/Warning flag pops up and the Build fails.
 
 ## ROM.sh    
 
-**SC2016** -  some grep commands in ScriBt require to keep the `$` literal  
+**SC2016** -  for keeping the `$` literal in some commands 
 
 **SC2030** -  Variables used in Subshell aren't used   
 **SC2031** -  ^^  
