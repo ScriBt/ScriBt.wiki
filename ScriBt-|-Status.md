@@ -1,9 +1,9 @@
 ![derpLife](https://cloud.githubusercontent.com/assets/14874906/26635154/736e11e8-4636-11e7-8581-d849519e09bd.png)
 
-ScriBt is `shellcheck` ed on every Push/PullReqMerge, automated by TravisCI.  
+We are humans, and errors are bound to occur. To make sure there are no obvious/harmful errors, ScriBt is `shellcheck` ed on every Push/Pull Activity, automated by TravisCI.  
 
 **Thanks to this work** - https://github.com/koalaman/shellcheck  
-That this has been made possible.
+That this has been made possible. :pray:  
 
 **TravisCI** page - https://travis-ci.org/ScriBt/ScriBt  
 You can check this page to know the current status of ScriBt
