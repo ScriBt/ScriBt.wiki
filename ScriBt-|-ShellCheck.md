@@ -25,16 +25,16 @@ Information on these flags can be viewed in the ShellCheck Wiki, selecting the f
 
 [**SC2016**](https://github.com/koalaman/shellcheck/wiki/SC2016) -  for keeping the `$` literal in some commands 
 
-**SC2030** -  Variables used in Subshell aren't used   
+[**SC2030**](https://github.com/koalaman/shellcheck/wiki/SC2030) -  Variables used in Subshell aren't used   
 **SC2031** -  ^^  
 
-**SC2046** -  In most of the cases, splitting is necessary  
-**SC2086** -  ^^ e.g. Command and its parameters are to be split
+[**SC2046**](https://github.com/koalaman/shellcheck/wiki/SC2046) -  In most of the cases, splitting is necessary  
+[**SC2086**](https://github.com/koalaman/shellcheck/wiki/SC2086) -  ^^ e.g. Command and its parameters are to be split
 
 <hr>
 
-**SC2119** -  mah coding style  ¯\\\_(ツ)_/¯    
-**SC2120** -  Same reason as above  
+[**SC2119**](https://github.com/koalaman/shellcheck/wiki/SC2119) -  mah coding style  ¯\\\_(ツ)_/¯    
+[**SC2120**](https://github.com/koalaman/shellcheck/wiki/SC2120) -  Same reason as above  
 
 Common syntax for functions  
 
@@ -47,31 +47,31 @@ function <function_name>()
 
 <hr>
 
-**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
+[**SC2153**](https://github.com/koalaman/shellcheck/wiki/SC2153) -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
 
 **Normal Assignment** : `VAR="Value";`  
 `shut_my_mouth` **Assignment** : `SB${SOMETHING} <- "Value"`  
 
 <hr>
 
-**SC2154** -  Same reason as SC2153  
+[**SC2154**](https://github.com/koalaman/shellcheck/wiki/SC2154) -  Same reason as SC2153  
 
-**SC2155** -  Nothing required to do with return values  
+[**SC2155**](https://github.com/koalaman/shellcheck/wiki/SC2155) -  Nothing required to do with return values  
 
 ## ROM.rc
 
-**SC2034** -  Variables are used in ROM.sh - ROM.rc is basically a companion script  
+[**SC2034**](https://github.com/koalaman/shellcheck/wiki/SC2034) -  Variables are used in ROM.sh - ROM.rc is basically a companion script  
 
-**SC2153** -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
+[**SC2153**](https://github.com/koalaman/shellcheck/wiki/SC2153) -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
 
-**SC2154** -  Variables that are referenced are assigned in ROM.sh  
+[**SC2154**](https://github.com/koalaman/shellcheck/wiki/SC2154) -  Variables that are referenced are assigned in ROM.sh  
 
 ## upScriBt.sh
 
-**SC2086** -  In most of the cases, splitting is necessary  
+[**SC2086**](https://github.com/koalaman/shellcheck/wiki/SC2086) -  In most of the cases, splitting is necessary  
 
 ## Common Flags
 
-**SC2164** -  Variables are set by ScriBt, and not the user. Therefore, no fallback is required
+[**SC2164**](https://github.com/koalaman/shellcheck/wiki/SC2164) -  Variables are set by ScriBt, and not the user. Therefore, no fallback is required
 
-**SC1090** -  Most of the files which are `source`d are System Files
+[**SC1090**](https://github.com/koalaman/shellcheck/wiki/SC1090) -  Most of the files which are `source`d are System Files
