@@ -1,5 +1,3 @@
-# WIP
-
 ScriBt is `shellcheck` ed on every Push/PullReqMerge, automated by TravisCI.  
 
 **Thanks to this work** - https://github.com/koalaman/shellcheck  
@@ -14,12 +12,12 @@ We get the Build Status to be passing before shipping it (to master).
 
 **Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
 
-## Suppressed Flags
+# Suppressed Flags
 
 These warning flags by `shellcheck` have been suppressed with the reason for each flag shown below  
 Any other Error/Warning flag pops up and the Build fails.
 
-### ROM.sh    
+## ROM.sh    
 
 **SC2016** -  some grep commands in ScriBt require to keep the `$` literal  
 
@@ -29,7 +27,7 @@ Any other Error/Warning flag pops up and the Build fails.
 **SC2046** -  In most of the cases, splitting is necessary  
 **SC2086** -  ^^ e.g. Command and its parameters are to be split
 
-**SC2119** -  Coding style *shrugs*  
+**SC2119** -  mah coding style  ¯\_(ツ)_/¯    
 **SC2120** -  Same reason as above  
 
 Common syntax for functions  
@@ -50,7 +48,7 @@ function <function_name>()
 
 **SC2155** -  Nothing required to do with return values  
 
-### ROM.rc
+## ROM.rc
 
 **SC2034** -  Variables are used in ROM.sh - ROM.rc is basically a companion script  
 
@@ -58,11 +56,11 @@ function <function_name>()
 
 **SC2154** -  Variables that are referenced are assigned in ROM.sh  
 
-### upScriBt.sh
+## upScriBt.sh
 
 **SC2086** -  In most of the cases, splitting is necessary  
 
-### Common Flags
+## Common Flags
 
 **SC2164** -  Variables are set by ScriBt, and not the user. Therefore, no fallback is required
 
