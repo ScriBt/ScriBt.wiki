@@ -49,15 +49,15 @@ To add a Remote, you need to enter this code in the Custom Manifest
 
 ```
 <remote  name="name_of_your_choice"
-            fetch="https://website_url.com" />
+         fetch="https://website_url.com" />
 ```
 
 It can also be used for Creating **Aliases** from Several Repos. For example, to add the CM Repository as a remote...
 
 ```
 <remote  name="cm"
-            fetch="https://github.com/LineageOS"
-            revision="cm-14.1" />
+         fetch="https://github.com/LineageOS"
+         revision="cm-14.1" />
 ```
 
 Where **revision** is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned for projects.
