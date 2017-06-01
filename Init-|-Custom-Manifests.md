@@ -12,6 +12,18 @@ Custom Manifests (popularly called `local manifests`) act as an Addition to the 
 
 These manifests should be made under .repo/local_manifests folder. Name of the manifest can be user-desired, default is local_manifest.xml
 
+## Can ScriBt do it for me ?
+
+Yes. **Manifest Generator** can generate a custom manifest with the desired actions such as Adding/Removing a repository, Adding a remote, Replacing a repository etc.
+
+![manifest_gen](https://cloud.githubusercontent.com/assets/14874906/26673200/a9c49ab6-46d9-11e7-9a8d-95e066182838.png)  
+
+Nothing of a guide is required to run this module. If you want to know how a manifest works, then there's a guide below this topic to understand it.  
+
+User is asked whether to generate a custom manifest after Initializing a ROM's manifest. Alternatively, one can access **Manifest Generator** by heading on to **Tools -> Generate Custom Manifest**  
+
+**One has to note that Manifest Generator can be used ONLY if a ROM repo is initialized**  
+
 ##  Basic Syntax of a Manifest (XML)
 
 ```
