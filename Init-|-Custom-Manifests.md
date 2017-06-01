@@ -14,12 +14,14 @@ These manifests should be made under .repo/local_manifests folder. Name of the m
 
 ##  Basic Syntax of a Manifest (XML)
 
-`<?xml version="1.0" encoding="UTF-8"?>`  
-`<manifest>`  
-`...`  
-`Statements`  
-`...`  
-`</manifest>`  
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+...  
+Statements  
+...
+</manifest>
+```
 
 **Explanations**
 
@@ -45,14 +47,18 @@ And many more...
 
 To add a Remote, you need to enter this code in the Custom Manifest
 
-```<remote  name="name_of_your_choice"
-            fetch="https://website_url.com" />```
+```
+<remote  name="name_of_your_choice"
+            fetch="https://website_url.com" />
+```
 
 It can also be used for Creating **Aliases** from Several Repos. For example, to add the CM Repository as a remote...
 
-```<remote  name="cm"
+```
+<remote  name="cm"
             fetch="https://github.com/LineageOS"
-            revision="cm-14.1" />```
+            revision="cm-14.1" />
+```
 
 Where **revision** is the default branch of a Repository in this Organization to be synced if no revision tag is mentioned for projects.
 
@@ -60,7 +66,7 @@ Where **revision** is the default branch of a Repository in this Organization to
 
 Here, the Remote is 'cm' whose Fetch URL is https://github.com/LineageOS. `repo` searches for this name under this Fetch tag.
 
-This line is interpreted as...
+This line can interpreted as...
 
 Sync the project which is located at `https://github.com/LineageOS/android_packages_apps_Snap` and whose revision/branch is `cm-14.1` to the path `packages/apps/Snap`
 
