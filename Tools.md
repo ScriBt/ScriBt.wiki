@@ -1,6 +1,6 @@
 Tools. Setting up the Build Environment and making the System ready to build Android.  
 
-![Tools](https://cloud.githubusercontent.com/assets/14874906/22964655/bbbc3e20-f37f-11e6-8727-90e36b735479.png)
+![Tools](https://cloud.githubusercontent.com/assets/14874906/26674792/30734936-46df-11e7-9891-d716e95b7534.png)
 
 This function helps the user to make his/her System ready for building Android. Tools provided by ScriBt are...  
 
@@ -53,3 +53,11 @@ This action installs the _make 3.81_ binary in the system.
 ### Add ScriBt to PATH
 
 This is more of a Feature (aka ScriBtofy), which is explained [here](https://github.com/a7r3/ScriBt/wiki/Features#scribtofy)  
+
+### Create a ScriBt Update [ScriBt-Devs ONLY]
+
+An update creator for ScriBt, for us.
+
+### Generate a Custom Manifest
+
+[Featured "Manifest Generator", description about it is in here](https://github.com/ScriBt/ScriBt/wiki/Init-%7C-Custom-Manifests#can-scribt-do-it-for-me-)
