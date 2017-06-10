@@ -72,6 +72,6 @@ function <function_name>()
 
 ## Common Flags
 
-[**SC2164**](https://github.com/koalaman/shellcheck/wiki/SC2164) -  Variables are set by ScriBt, and not the user. Therefore, no fallback is required
+[**SC2164**](https://github.com/koalaman/shellcheck/wiki/SC2164) -  Variables are not fetched from the user. Therefore, no fallback is required
 
 [**SC1090**](https://github.com/koalaman/shellcheck/wiki/SC1090) -  Most of the files which are `source`d are System Files
