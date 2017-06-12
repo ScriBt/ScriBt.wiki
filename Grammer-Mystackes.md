@@ -1,4 +1,4 @@
-```<rant>``  
+```<rant>```  
 
 <h1>Documentation sucks</h1>  
 
