@@ -1,6 +1,6 @@
 ```<rant>```  
 
-<p size="10">Documentation sucks</p>  
+<h1>Documentation sucks</h1>  
 
 ![docs](https://user-images.githubusercontent.com/14874906/27052124-484def66-4fd6-11e7-8fa8-0260a8052c8f.jpg)
 
