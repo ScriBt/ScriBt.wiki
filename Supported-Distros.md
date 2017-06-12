@@ -1,4 +1,4 @@
-#List of supported Distributions so far
+# List of supported GNU/Linux Distributions so far
 
 Distributions are said to be "supported" if one could get a list of packages (required for building Android) installed properly. Getting Android built is a Secondary requirement.  
 
@@ -21,7 +21,7 @@ Distributions are said to be "supported" if one could get a list of packages (re
 
 **Installation of Dependencies are tested on the latest versions of the above mentioned Distributions**  
 
-##Information Related to Distributions  
+## Information Related to Distributions  
 
 Android can be built only on **64-bit Machines** running a GNU/Linux Distribution or Mac 
 32-bit Linux systems can only build ```Android Froyo``` and earlier  
