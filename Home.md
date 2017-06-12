@@ -10,6 +10,8 @@ ScriBt is based on various Developer and User Experiences and would be based on 
 
 _**ScriBt is completely an Open-Source Project** and is licensed under the GNU General Public License version 3, available in the File [LICENSE](https://raw.githubusercontent.com/a7r3/ScriBt/master/LICENSE)._
 
+^^ It would be nice if you mention this Project if you make use of its code, just a personal request.  
+
 To start Reading further, following is the List of Content Pages, ordered with respect to the Procedural steps.
 
 [Usage](https://github.com/a7r3/ScriBt/wiki/Usage)
