@@ -6,9 +6,11 @@ Files in **src/** are **Not Code** - but are Informational Modules, which are re
 
 `ROM_NAME` is the full name of a ROM, which is shown to the user.  
 
+`ROMNIS` - **ROM** **N**ame **I**n **S**ource - eg. `cm`, `lineage`, `aosp`, `full`, etc.
+
 ## `src` - Directory Structure  
   
-### distro/*.rc
+### distro/[distro_codename].rc
 
 * Folder containing `*.rc` files for each Supported distro, named after the **ID** of each distro.  
   - `ID` as in the file `/etc/os-release`
@@ -59,12 +61,12 @@ Yeah, this one.
 * Same information as above, except for a change in Point 2  
   - The ROM is buildable only for Pixel/Nexus Devices  
 
-### utils/*.rc
+### utils/[binary_file]
 
 * Contains certain binaries which are required by the Tools Installer  
   - [Tools](https://github.com/ScriBt/ScriBt/wiki/Tools)  
 
-### strat/*.rc
+### strat/[ROMNIS].rc
 
 * Contains strategies to add a Device to a ROM vendor  
 * Files are named after ROM's codename
