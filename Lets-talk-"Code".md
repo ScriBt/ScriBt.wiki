@@ -2,7 +2,9 @@
 
 **WikiPage which describes each file in the source tree.**  
 
-**ROM.sh** is the main file, containing all the logical/programmatical stuff to run various modules inside ScriBt
+**ROM.sh** is the heart of ScriBt.  
+
+`ScriBt="ROM.sh";`
 
 Files in **src/** are **Not Code** - but are Informational Modules, which are required by ScriBt to execute any module.  
 
