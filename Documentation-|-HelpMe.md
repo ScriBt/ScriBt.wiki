@@ -14,7 +14,7 @@ So...
 
 Just the "inner" me ranting...  
 
-If you think this wiki has grammatical errors/mistakes, feel free to contact me or joining the discussion group for getting it corrected  
+If you think this wiki has grammatical errors/mistakes, feel free to contact me or join the Project's discussion group for dealing with it.    
 
 [Telegram | Personal ID](https://t.me/I_Iz_N00b)
 
