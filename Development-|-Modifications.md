@@ -29,17 +29,29 @@ Files in src/ are **Not Code** - but are Informational Modules, which are requir
 ### pkgs/D_XY_.rc
 
 * Folder containing `*.rc` files which contain Package Lists according to the **Year of Release**  
-              - X/Y denotes the Last two digits of **Release Year**  
-              - Required for Ubuntu/Debian based GNU/Linux distributions
+  - X/Y denotes the Last two digits of **Release Year**  
+  - Required for Ubuntu/Debian based GNU/Linux distributions
 
 ### roms/caf/[ROM_NAME].rc
 
-*Consists of Information on a ROM's Source in GitHub (or any code-hosting website)
+* Consists of Information on a ROM's Source in GitHub (or any code-hosting website)
 * ROM present in here should be buildable for CAF (Qualcomm) devices, as well as for Pixel/Nexus Devices    
-* Information required by a ROM
+* Information required by a ROM  
   - ROM's GitHub Organization/User name (eg. LineageOS)
   - Name of ROM's manifest repo (eg. android.git)
   - ROM's codename (lineage)
   - If the ROM source contains both CAF as well as Non-CAF (Pure AOSP) sources, AND if their CAF branches contain the word 'caf' in it (DirtyUnicorns/NitrogenOS for instance), then a variable 'CNS' is required to be set to 'y' in this way  
-  `CNS="y";`
+  `CNS="y";`  
 
+### roms/aosp/[ROM_NAME].rc
+
+* Same information as above, except for a change in Point 2  
+  - The ROM is buildable only for Pixel/Nexus Devices  
+
+### misc/banner.rc
+
+* Contains the ScriBt startup banner
+
+### misc/intmake.rc
+
+* Contains the Content of the Apache2 License, which is included in Device-ROM Target makefiles
