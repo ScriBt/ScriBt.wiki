@@ -41,6 +41,8 @@ Yeah, this one.
   - `xy` denotes the Last two digits of **Release Year**  
   - Required for Ubuntu/Debian based GNU/Linux distributions
 
+* Arch Linux packages list is present in [archcommon.rc](https://github.com/404/)
+
 ### roms/caf/[ROM_NAME].rc
 
 * Consists of Information on a ROM's Source in GitHub (or any code-hosting website)
