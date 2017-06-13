@@ -35,10 +35,10 @@ Yeah, this one.
 
 * Contains the Content of the Apache2 License, which is included in Device-ROM Target makefiles  
 
-### pkgs/D**.rc
+### pkgs/Dxy.rc
 
 * Folder containing `*.rc` files which contain Package Lists according to the **Year of Release**  
-  - X/Y denotes the Last two digits of **Release Year**  
+  - `xy` denotes the Last two digits of **Release Year**  
   - Required for Ubuntu/Debian based GNU/Linux distributions
 
 ### roms/caf/[ROM_NAME].rc
