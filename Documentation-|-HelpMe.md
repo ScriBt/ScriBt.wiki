@@ -12,7 +12,7 @@
 
 ```</rant>```
 
-Just the "inner" me ranting...  
+_Just the "inner" me ranting..._  
 
 If you think this wiki has grammatical errors/mistakes, feel free to contact me or join the Project's discussion group for dealing with it.    
 
