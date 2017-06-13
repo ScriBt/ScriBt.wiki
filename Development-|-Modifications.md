@@ -6,12 +6,12 @@ Files in src/ are **Not Code** - but are Informational Modules, which are requir
 
 ## `src` - Directory Structure  
 
-| File/Folder      | Information                   |
-----------------------------------------------------
-upScriBt.sh      | A script which updates **ScriBt** to the latest version  
-|                 | Provides changelog from **local tag** to the **latest tag**
-|                 | Inspired from JustArchi's updater-code for the [ArchiKitchen Project](https://github.com/JustArchi/ArchiKitchen)  
-                 | Initially developed by me, completely re-written later by [Tim Schumacher](https://github.com/TimSchumi)  
+| File/Folder      | Information                                                              |
+| ---------------- | -------------------------------------------------------------------------|
+| upScriBt.sh      | A script which updates **ScriBt** to the latest version  
+|                  | Provides changelog from **local tag** to the **latest tag**
+|                  | Inspired from JustArchi's updater-code for the [ArchiKitchen Project](https://github.com/JustArchi/ArchiKitchen)  
+|                  | Initially developed by me, completely re-written later by [Tim Schumacher](https://github.com/TimSchumi)  
 ----------------------------------------------------
 dist_db.rc       | Script to detect a distro and assign a package list according to its **Version** as well as its **Year Of Release**  
 ----------------------------------------------------
