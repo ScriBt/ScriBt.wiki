@@ -85,4 +85,4 @@ Yeah, this one.
 
 ### usage.rc
 
-* Script which talks about the Usage of ScriBt  
+* Script which talks about the [Usage of ScriBt](https://github.com/ScriBt/ScriBt/wiki/Usage)  
