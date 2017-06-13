@@ -1,4 +1,6 @@
-## Lets talk "Code"
+## Advice : Developers ONLY!
+
+**WikiPage which describes each file in the source tree.**  
 
 **ROM.sh** is the main file, containing all the logical/programmatical stuff to run various modules inside ScriBt
 
