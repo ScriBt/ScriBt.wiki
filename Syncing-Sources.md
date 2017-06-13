@@ -6,11 +6,11 @@ Size of the Source after Checking out would be around 35-40GB (Size of the Check
 
 ### Number of Threads
 
-Simultaneous number of threads to be used for Syncing sources. If you have a weak Internet Connection OR you want to take a look at the Output, set the Number of Jobs to 1, else set it according to your wish (No of threads <= No of CPU cores)
+No. of threads to be used for Syncing sources. If you have a weak Internet Connection OR you want to take a look at the Output, set the Number of Jobs to 1, else set it according to your wish (No of threads <= No of CPU cores - Recommended)
 
 ### Silent Sync
 
-If Enabled, Sync output won't be shown. But, Output of checking out files is shown
+If Enabled, Sync output won't be shown. But, file-checkout progress is shown irrespective of it.
 
 ### Sync current Branch
 
@@ -37,7 +37,7 @@ Force Sync            -> **Disabled**
 Clone Depth           -> **not used**
 
 **Sync can be resumed from one point.**
-User can **cancel the Sync** by Pressing the Keyboard Combo `Ctrl+C` or performing the command `killall python` in another TAB.
+User can **cancel the Sync** by performing the command `killall python` in another TAB.
 
 # Common Sync Errors
 
