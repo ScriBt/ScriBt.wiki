@@ -12,7 +12,7 @@ You can check this page to know the current status of ScriBt
 
 **We get the Build Status to be passing before shipping it (to master).**  
 
-**Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck.sh  
+**Automation script** - https://github.com/ScriBt/ScriBt-Examples/blob/master/shellcheck_new.sh  
 
 # Suppressed Flags
 
@@ -58,20 +58,18 @@ function <function_name>()
 
 [**SC2155**](https://github.com/koalaman/shellcheck/wiki/SC2155) -  Nothing required to do with return values  
 
-## ROM.rc
+## All files under src/
 
-[**SC2034**](https://github.com/koalaman/shellcheck/wiki/SC2034) -  Variables are used in ROM.sh - ROM.rc is basically a companion script  
-
-[**SC2153**](https://github.com/koalaman/shellcheck/wiki/SC2153) -  Variables starting with "SB" are set by `shut_my_mouth`. They are not assigned the normal way  
-
-[**SC2154**](https://github.com/koalaman/shellcheck/wiki/SC2154) -  Variables that are referenced are assigned in ROM.sh  
+[**SC2034**](https://github.com/koalaman/shellcheck/wiki/SC2034) -  Variables are used in ROM.sh  
 
 ## upScriBt.sh
 
-[**SC2086**](https://github.com/koalaman/shellcheck/wiki/SC2086) -  In most of the cases, splitting is necessary  
+**NONE**  
 
 ## Common Flags
 
 [**SC2164**](https://github.com/koalaman/shellcheck/wiki/SC2164) -  Variables are not fetched from the user. Therefore, no fallback is required
 
-[**SC1090**](https://github.com/koalaman/shellcheck/wiki/SC1090) -  Most of the files which are `source`d are System Files
+[**SC1090**](https://github.com/koalaman/shellcheck/wiki/SC1090) -  Most of the files which are `source`d are System Files  
+
+[**SC1091**](https://github.com/koalaman/shellcheck/wiki/SC1091) - `source`'d files are system files  
