@@ -6,19 +6,19 @@ I'd like to say thanks to...
 
 All the ROM Developers for their Dedication towards Android ROM Development, and Linux Shell Programming
 
-[@jackeagle](http://forum.xda-developers.com/member.php?u=5216756)   -     For his [Awesome Guide](http://forum.xda-developers.com/chef-central/android/guide-android-rom-development-t2814763) to build a ROM, an Inspiration!  
-[@Adrian DC](http://forum.xda-developers.com/member.php?u=2233641)   -     For his contributions and support throughout the Entire development of ScriBt  
-[@nosedive](http://forum.xda-developers.com/member.php?u=1090313)    -     For adding ArchLinux support to ScriBt  
-[@akhilnarang](http://forum.xda-developers.com/member.php?u=5854483) -     For providing Initial support  
-[@CubeDev](http://forum.xda-developers.com/member.php?u=7693041)     -     For his contribution of showing build completion time  
-[@JustArchi](http://forum.xda-developers.com/member.php?u=5161352)   -     For ArchiKitchen's Update Code  
-[@TimSchumi](https://forum.xda-developers.com/member.php?u=7331587)  -     For his Contributions
+[**@jackeagle**](http://forum.xda-developers.com/member.php?u=5216756)   -     For his [Awesome Guide](http://forum.xda-developers.com/chef-central/android/guide-android-rom-development-t2814763) to build a ROM, an Inspiration!  
+[**@Adrian DC**](http://forum.xda-developers.com/member.php?u=2233641)   -     For his contributions and support throughout the Entire development of ScriBt  
+[**@nosedive**](http://forum.xda-developers.com/member.php?u=1090313)    -     For adding ArchLinux support to ScriBt  
+[**@akhilnarang**](http://forum.xda-developers.com/member.php?u=5854483) -     For providing Initial support  
+[**@CubeDev**](http://forum.xda-developers.com/member.php?u=7693041)     -     For his contribution of showing build completion time  
+[**@JustArchi**](http://forum.xda-developers.com/member.php?u=5161352)   -     For ArchiKitchen's Update Code  
+[**@TimSchumi**](https://forum.xda-developers.com/member.php?u=7331587)  -     For his Contributions
 
-[@shavendum](http://forum.xda-developers.com/member.php?u=5738548) [@Araib93](http://forum.xda-developers.com/member.php?u=5052623) - For helping with initial Wiki writings
+[**@shavendum**](http://forum.xda-developers.com/member.php?u=5738548) [**@Araib93**](http://forum.xda-developers.com/member.php?u=5052623) - For helping with initial Wiki writings
 
-[shields.io](https://shields.io) - For those ![Beautiful | Badges](https://img.shields.io/badge/Beautiful-Badges-brightgreen.svg)
+[**shields.io**](https://shields.io) - For those ![Beautiful | Badges](https://img.shields.io/badge/Beautiful-Badges-brightgreen.svg)
 
-[XDA-Developers' Forums](https://forum.xda-developers.com) - For making it Popular to the Public!
+[**XDA-Developers' Forums**](https://forum.xda-developers.com) - For posting about ScriBt on XDA Portal
 
 ## Bash Resources
 
