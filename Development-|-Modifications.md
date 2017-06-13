@@ -4,7 +4,7 @@ ROM.sh is the main file, containing all the logical/programmatical stuff to run 
 
 Files in src/ are **Not Code** - but are Informational Modules, which are required by ScriBt to execute any module
 
-## `src` - Directory Structure
+## `src` - Directory Structure  
 
 | File/Folder      | Information                   |
 ----------------------------------------------------
