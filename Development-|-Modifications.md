@@ -14,7 +14,7 @@ Files in **src/** are **Not Code** - but are Informational Modules, which are re
   - `ID` as in the file `/etc/os-release`
 * Contains Package-List assignments according to its **Year of Release**  
 
-### info/
+### info/*.rc
 
 * `rc` files containing echo statements, which act as explanatory statements to certain prompts  
 
