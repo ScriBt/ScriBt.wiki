@@ -14,7 +14,7 @@ All the ROM Developers for their Dedication towards Android ROM Development, and
 [@JustArchi](http://forum.xda-developers.com/member.php?u=5161352)   -     For ArchiKitchen's Update Code  
 [@TimSchumi](https://forum.xda-developers.com/member.php?u=7331587)  -     For his Contributions
 
-[@shavendum](http://forum.xda-developers.com/member.php?u=5738548) [@Araib93](http://forum.xda-developers.com/member.php?u=5052623) - For helping with all these writings
+[@shavendum](http://forum.xda-developers.com/member.php?u=5738548) [@Araib93](http://forum.xda-developers.com/member.php?u=5052623) - For helping with initial Wiki writings
 
 [shields.io](https://shields.io) - For those ![Beautiful | Badges](https://img.shields.io/badge/Beautiful-Badges-brightgreen.svg)
 
