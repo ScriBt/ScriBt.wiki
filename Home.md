@@ -1,4 +1,4 @@
-![ScriBt Banner](https://github.com/ScriBt/images/raw/master/ScriBtLogo.png)
+<img src="https://github.com/ScriBt/images/raw/master/ScriBtLogo.png" alt="Smiley face" height="42" width="42">
 
 # About Projekt ScriBt
 
