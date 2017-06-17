@@ -1,4 +1,4 @@
-![ScriBt Banner](https://github.com/ScriBt/images/raw/master/ScriBtlogo.png)
+![ScriBt Banner](https://github.com/ScriBt/images/raw/master/ScriBtLogo.png)
 
 # About Projekt ScriBt
 
