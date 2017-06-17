@@ -12,7 +12,7 @@ Each command is explained, parameter by parameter
 
 **Preview:**
 
-![cmdprex](https://github.com/ScriBt/images/cmdprex.png)
+![cmdprex](https://github.com/ScriBt/images/raw/master/cmdprex.png)
 
 This feature fulfils the aspect _"Easy and Understandable"_ :smile:  
 
