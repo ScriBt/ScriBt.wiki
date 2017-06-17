@@ -1,4 +1,4 @@
-![ScriBt Banner](https://camo.githubusercontent.com/5cec6457504eb9c4651db6a22c48414a083215e7/687474703a2f2f692e696d6775722e636f6d2f357039376639692e706e673f32)
+![ScriBt Banner](https://github.com/ScriBt/images/raw/master/ScriBtlogo.png)
 
 # About Projekt ScriBt
 
