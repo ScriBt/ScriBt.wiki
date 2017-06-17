@@ -1,4 +1,4 @@
-<img src="https://github.com/ScriBt/images/raw/master/ScriBtLogo.png" alt="ScriBt Logo" height="580" width="230">
+<img src="https://github.com/ScriBt/images/raw/master/ScriBtLogo.png" alt="ScriBt Logo" height="230" width="580">
 
 # About Projekt ScriBt
 
