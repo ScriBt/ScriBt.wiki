@@ -136,7 +136,7 @@ source occur time to time, and eventually are merged as commits to the respectiv
 ScriBt removes the hassle of "**What changes did I make for Previous Successful build ? :thinking:**"
 by the Patch Manager Feature
 
-![Patch Manager](https://cloud.githubusercontent.com/assets/14874906/23702774/b76963c6-0422-11e7-817e-7e38318bda0e.png)
+![Patch Manager](https://github.com/ScriBt/images/raw/master/PatchManager.png)
 
 ## How does it work ?
 
